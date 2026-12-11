@@ -1,8 +1,5 @@
 const state = {
   records: [],
-  originalRecords: [],
-  edits: {},
-  currentEditId: "",
   analysis: null,
   q: "",
   category: "",
@@ -17,7 +14,6 @@ const state = {
   networkMin: 1,
 };
 
-const EDIT_STORAGE_KEY = "ecr-corpus-local-edits-v1";
 const CACHE_VERSION = "20261210-official-equivalent";
 
 const chartText = {
@@ -186,166 +182,12 @@ function escapeHtml(value) {
     .replaceAll('"', "&quot;");
 }
 
-function readStoredEdits() {
-  try {
-    return JSON.parse(localStorage.getItem(EDIT_STORAGE_KEY) || "{}");
-  } catch {
-    return {};
-  }
-}
-
-function applyStoredEdits(records, edits) {
-  return records.map((record) => edits[record.id] ? { ...record, ...edits[record.id] } : record);
-}
-
-function saveStoredEdits() {
-  localStorage.setItem(EDIT_STORAGE_KEY, JSON.stringify(state.edits));
-}
-
 function updateCorpusStats() {
   $("#statEntries").textContent = state.records.length;
   $("#statChecked").textContent = state.records.filter((record) => record.humanChecked).length;
   $("#statTerms").textContent = state.records
     .reduce((total, record) => total + record.terms.length, 0)
     .toLocaleString(currentLang());
-}
-
-function renderEditStatus() {
-  const count = Object.keys(state.edits).length;
-  $("#editStatus").textContent = currentLang() === "zh"
-    ? `${count} 筆本地修改，只儲存在目前瀏覽器`
-    : `${count} local ${count === 1 ? "edit" : "edits"}, stored in this browser`;
-  $("#exportEditedButton").disabled = count === 0;
-  $("#resetEditsButton").disabled = count === 0;
-}
-
-function downloadBlob(filename, type, text) {
-  const blob = new Blob([text], { type });
-  const link = document.createElement("a");
-  link.href = URL.createObjectURL(blob);
-  link.download = filename;
-  link.click();
-  URL.revokeObjectURL(link.href);
-}
-
-function fillEditorSelect(select, names, selected, label) {
-  select.replaceChildren();
-  names.forEach((name) => {
-    const option = document.createElement("option");
-    option.value = name;
-    option.textContent = label(name);
-    option.selected = name === selected;
-    select.append(option);
-  });
-}
-
-function openEditor(record) {
-  state.currentEditId = record.id;
-  $("#editDialogTitle").textContent = `${record.id} · ${currentLang() === "zh" ? "編輯語料" : "Edit corpus entry"}`;
-  $("#editZh").value = record.zh;
-  $("#editEn").value = record.en;
-  $("#editDynasty").value = record.dynasty || "";
-  $("#editObjectType").value = record.objectType || "";
-  const categories = [...new Set([
-    ...state.analysis.categories.map((item) => item.name),
-    record.category,
-  ].filter(Boolean))];
-  const lexicalNames = [...new Set([
-    ...state.analysis.lexical.map((item) => item.name),
-    record.lexicalFocus,
-  ].filter(Boolean))];
-  fillEditorSelect($("#editCategory"), categories, record.category, categoryLabel);
-  fillEditorSelect($("#editLexical"), lexicalNames, record.lexicalFocus, lexicalLabel);
-  $("#editStrategies").innerHTML = Object.keys(UI_STRINGS.strategies).map((strategy) => `
-    <label>
-      <input type="checkbox" name="editStrategy" value="${escapeHtml(strategy)}" ${record.strategies.includes(strategy) ? "checked" : ""}>
-      <span>${escapeHtml(strategyLabel(strategy))}</span>
-    </label>`).join("");
-  $("#editTerms").value = record.terms.map((term) =>
-    `${term.zh} | ${term.en.trim()} | ${term.category} | ${(term.strategies || record.strategies).join(" + ")}`,
-  ).join("\n");
-  $("#editChecked").checked = record.humanChecked;
-  $("#editDialog").showModal();
-}
-
-function parseEditedTerms(value, fallbackStrategies) {
-  return value.split("\n")
-    .map((line) => line.trim())
-    .filter(Boolean)
-    .map((line) => {
-      const [zh, en, category, strategyText] = line.split("|").map((part) => part.trim());
-      if (!zh || !en) throw new Error(currentLang() === "zh" ? "每個詞對都需要中文和英文。" : "Every term pair needs a Chinese and English value.");
-      const parsedStrategies = strategyText
-        ? strategyText.split(/\s*\+\s*/).filter(Boolean)
-        : [...fallbackStrategies];
-      if (!parsedStrategies.length || parsedStrategies.some((strategy) => !UI_STRINGS.strategies[strategy])) {
-        throw new Error(currentLang() === "zh" ? "每個詞都需要至少一種有效策略。" : "Every term needs at least one valid strategy.");
-      }
-      return {
-        zh,
-        en,
-        category: category || "Motif, symbol or subject",
-        strategies: parsedStrategies,
-      };
-    });
-}
-
-function saveEditedRecord(event) {
-  event.preventDefault();
-  const index = state.records.findIndex((record) => record.id === state.currentEditId);
-  if (index < 0) return;
-  const strategies = $$('input[name="editStrategy"]:checked').map((input) => input.value);
-  if (!strategies.length) {
-    window.alert(currentLang() === "zh" ? "請最少選擇一種翻譯策略。" : "Select at least one translation strategy.");
-    return;
-  }
-  let terms;
-  try {
-    terms = parseEditedTerms($("#editTerms").value, strategies);
-  } catch (error) {
-    window.alert(error.message);
-    return;
-  }
-  const lexicalFocus = $("#editLexical").value;
-  const updated = {
-    ...state.records[index],
-    zh: $("#editZh").value.trim(),
-    en: $("#editEn").value.trim(),
-    dynasty: $("#editDynasty").value.trim(),
-    objectType: $("#editObjectType").value.trim(),
-    category: $("#editCategory").value,
-    lexicalFocus,
-    lexicalTags: [...new Set([
-      lexicalFocus,
-      ...terms.map((term) => term.category).filter(Boolean),
-    ])],
-    strategies,
-    strategy: strategies.join(" + "),
-    terms,
-    humanChecked: $("#editChecked").checked,
-    humanCheckedLabel: $("#editChecked").checked ? "yes" : "no",
-  };
-  state.records[index] = updated;
-  state.edits[updated.id] = updated;
-  saveStoredEdits();
-  $("#editDialog").close();
-  updateCorpusStats();
-  renderEditStatus();
-  render();
-}
-
-function resetLocalEdits() {
-  if (!window.confirm(currentLang() === "zh" ? "確定重設所有本地修改？" : "Reset all local edits?")) return;
-  state.edits = {};
-  localStorage.removeItem(EDIT_STORAGE_KEY);
-  state.records = [...state.originalRecords];
-  updateCorpusStats();
-  renderEditStatus();
-  render();
-}
-
-function downloadEditedCorpus() {
-  downloadBlob("corpus-edited.json", "application/json;charset=utf-8", JSON.stringify(state.records, null, 2));
 }
 
 function strategyGroups(records) {
@@ -718,8 +560,7 @@ function renderTable(records) {
       <td>${lexicalTagTokens(record)}</td>
       <td><div class="strategy-cell">${strategyTokens(record.strategies)}</div></td>
       <td><span class="${record.humanChecked ? "status-yes" : "status-no"}">${record.humanChecked ? (currentLang() === "zh" ? "是" : "yes") : (currentLang() === "zh" ? "否" : "no")}</span></td>
-      <td><a href="${escapeHtml(record.sourceZh)}" target="_blank" rel="noreferrer">${escapeHtml(record.id)}</a></td>
-      <td><button type="button" class="row-edit-button" data-edit-id="${escapeHtml(record.id)}">${currentLang() === "zh" ? "編輯" : "Edit"}</button></td>`;
+      <td><a href="${escapeHtml(record.sourceZh)}" target="_blank" rel="noreferrer">${escapeHtml(record.id)}</a></td>`;
     row.querySelector(".title-search-button").addEventListener("click", () => setFilters({ q: record.zh }));
     tbody.append(row);
   });
@@ -785,17 +626,6 @@ function attachEvents() {
     renderNetwork(filteredRecords());
   });
   $("#exportButton").addEventListener("click", downloadCsv);
-  $("#exportEditedButton").addEventListener("click", downloadEditedCorpus);
-  $("#resetEditsButton").addEventListener("click", resetLocalEdits);
-  $("#closeEditor").addEventListener("click", () => $("#editDialog").close());
-  $("#cancelEditor").addEventListener("click", () => $("#editDialog").close());
-  $("#editForm").addEventListener("submit", saveEditedRecord);
-  $("#corpusTable tbody").addEventListener("click", (event) => {
-    const button = event.target.closest("[data-edit-id]");
-    if (!button) return;
-    const record = state.records.find((item) => item.id === button.dataset.editId);
-    if (record) openEditor(record);
-  });
   $("#prevPage").addEventListener("click", () => {
     state.page -= 1;
     writeUrlState();
@@ -824,7 +654,6 @@ function attachEvents() {
     populateSelects();
     syncControls();
     renderStrategyLegend();
-    renderEditStatus();
     render();
   });
 }
@@ -834,9 +663,7 @@ async function boot() {
     fetch(`data/corpus.json?v=${CACHE_VERSION}`, { cache: "no-store" }),
     fetch(`data/analysis.json?v=${CACHE_VERSION}`, { cache: "no-store" }),
   ]);
-  state.originalRecords = await recordsResponse.json();
-  state.edits = readStoredEdits();
-  state.records = applyStoredEdits(state.originalRecords, state.edits);
+  state.records = await recordsResponse.json();
   state.analysis = await analysisResponse.json();
   readUrlState();
   $("#statEntries").textContent = state.analysis.n;
@@ -845,7 +672,6 @@ async function boot() {
   syncControls();
   attachEvents();
   renderStrategyLegend();
-  renderEditStatus();
   render();
 }
 

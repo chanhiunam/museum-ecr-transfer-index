@@ -6,7 +6,7 @@
   <title>Two Languages. One Object. | Museum ECR Transfer Index</title>
   <meta name="description" content="An interactive corpus of Chinese-English translation strategies in Taipei Palace Museum object titles.">
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="styles.css?v=20261211-final-v8">
+  <link rel="stylesheet" href="styles.css?v=20261211-final-v9">
 </head>
 <body data-page="explorer" data-lang="en">
   <header class="site-header">
@@ -179,13 +179,6 @@
           </div>
         </div>
         <div id="strategyLegend" class="strategy-legend" aria-label="Translation strategy colour key"></div>
-        <div class="edit-toolbar">
-          <p id="editStatus" aria-live="polite">No local edits</p>
-          <div>
-            <button id="exportEditedButton" class="text-button" type="button" data-en="Download edited corpus" data-zh="下載已編輯語料" disabled>Download edited corpus</button>
-            <button id="resetEditsButton" class="text-button" type="button" data-en="Reset local edits" data-zh="重設本地修改" disabled>Reset local edits</button>
-          </div>
-        </div>
         <div class="table-wrap">
           <table id="corpusTable">
             <thead>
@@ -199,7 +192,6 @@
                 <th data-sort="strategy" data-en="Title strategy" data-zh="標題策略">Title strategy</th>
                 <th data-en="Checked" data-zh="核查">Checked</th>
                 <th data-en="Source" data-zh="來源">Source</th>
-                <th data-en="Edit" data-zh="編輯">Edit</th>
               </tr>
             </thead>
             <tbody></tbody>
@@ -220,62 +212,7 @@
 
   <div id="tooltip" class="tooltip" hidden></div>
 
-      <dialog id="editDialog" class="edit-dialog">
-        <form id="editForm">
-          <div class="edit-dialog-header">
-            <div>
-              <p class="chart-label" data-en="Local corpus edit" data-zh="本地語料編輯">Local corpus edit</p>
-              <h2 id="editDialogTitle">Edit entry</h2>
-            </div>
-            <button id="closeEditor" class="dialog-close" type="button" aria-label="Close editor">×</button>
-          </div>
-          <div class="edit-form-grid">
-            <label>
-              <span data-en="Chinese title" data-zh="中文標題">Chinese title</span>
-              <input id="editZh" required>
-            </label>
-            <label>
-              <span data-en="English title" data-zh="英文標題">English title</span>
-              <input id="editEn" required>
-            </label>
-            <label>
-              <span data-en="Dynasty or period" data-zh="朝代或時期">Dynasty or period</span>
-              <input id="editDynasty">
-            </label>
-            <label>
-              <span data-en="Object type" data-zh="器物類型">Object type</span>
-              <input id="editObjectType">
-            </label>
-            <label>
-              <span data-en="Museum category" data-zh="館藏分類">Museum category</span>
-              <select id="editCategory"></select>
-            </label>
-            <label>
-              <span data-en="Primary object facet" data-zh="主要物件面向">Primary object facet</span>
-              <select id="editLexical"></select>
-            </label>
-          </div>
-          <fieldset class="edit-strategies">
-            <legend data-en="Translation strategies" data-zh="翻譯策略">Translation strategies</legend>
-            <div id="editStrategies"></div>
-          </fieldset>
-          <label class="edit-terms-field">
-            <span data-en="ECR terms: 中文 | English | category | strategies, one per line" data-zh="ECR 詞組：中文 | English | category | strategies，每行一組">ECR terms: 中文 | English | category | strategies, one per line</span>
-            <textarea id="editTerms" rows="6" placeholder="富春山居 | Dwelling in the Fuchun Mountains | Motif, symbol or subject | Retention + Direct Translation"></textarea>
-          </label>
-          <label class="edit-checked-field">
-            <input id="editChecked" type="checkbox">
-            <span data-en="I have checked this entry against the museum source" data-zh="我已對照博物館原始頁面核查此筆資料">I have checked this entry against the museum source</span>
-          </label>
-          <p class="edit-note" data-en="Changes are stored in this browser and update the explorer immediately. Download the edited corpus to replace the public data file." data-zh="修改會保存在這個瀏覽器，並即時更新探索介面。下載已編輯語料後，可替換公開網站的資料檔。">Changes are stored in this browser and update the explorer immediately. Download the edited corpus to replace the public data file.</p>
-          <div class="edit-dialog-actions">
-            <button id="cancelEditor" class="text-button" type="button" data-en="Cancel" data-zh="取消">Cancel</button>
-            <button class="solid-button" type="submit" data-en="Save changes" data-zh="儲存修改">Save changes</button>
-          </div>
-        </form>
-      </dialog>
-
   <script src="shared.js?v=20261211-final-v8"></script>
-  <script src="app.js?v=20261210-official-equivalent"></script>
+  <script src="app.js?v=20261211-final-v9"></script>
 </body>
 </html>
