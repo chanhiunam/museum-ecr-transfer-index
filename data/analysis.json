@@ -1,0 +1,5666 @@
+{
+  "generated": "2026-12-10",
+  "n": 500,
+  "terms": 1500,
+  "strategies": [
+    {
+      "name": "Retention",
+      "count": 246,
+      "share": 0.492
+    },
+    {
+      "name": "Specification",
+      "count": 135,
+      "share": 0.27
+    },
+    {
+      "name": "Direct Translation",
+      "count": 488,
+      "share": 0.976
+    },
+    {
+      "name": "Official Equivalent",
+      "count": 0,
+      "share": 0.0
+    },
+    {
+      "name": "Generalization",
+      "count": 111,
+      "share": 0.222
+    },
+    {
+      "name": "Substitution",
+      "count": 29,
+      "share": 0.058
+    },
+    {
+      "name": "Omission",
+      "count": 52,
+      "share": 0.104
+    }
+  ],
+  "lexical": [
+    {
+      "name": "Named reference",
+      "count": 72,
+      "share": 0.048
+    },
+    {
+      "name": "Religious iconography",
+      "count": 12,
+      "share": 0.008
+    },
+    {
+      "name": "Work or document type",
+      "count": 123,
+      "share": 0.082
+    },
+    {
+      "name": "Object form",
+      "count": 319,
+      "share": 0.21266666666666667
+    },
+    {
+      "name": "Material or technique",
+      "count": 282,
+      "share": 0.188
+    },
+    {
+      "name": "Motif, symbol or subject",
+      "count": 692,
+      "share": 0.4613333333333333
+    }
+  ],
+  "categories": [
+    {
+      "name": "Ceramics and bronze",
+      "count": 209
+    },
+    {
+      "name": "Jades and curios",
+      "count": 102
+    },
+    {
+      "name": "Painting",
+      "count": 98
+    },
+    {
+      "name": "Books and documents",
+      "count": 50
+    },
+    {
+      "name": "Calligraphy",
+      "count": 32
+    },
+    {
+      "name": "Textiles",
+      "count": 9
+    }
+  ],
+  "objects": [
+    {
+      "name": "Bronze",
+      "count": 135
+    },
+    {
+      "name": "Painting",
+      "count": 98
+    },
+    {
+      "name": "Ceramics",
+      "count": 74
+    },
+    {
+      "name": "Jades",
+      "count": 62
+    },
+    {
+      "name": "Curio",
+      "count": 40
+    },
+    {
+      "name": "Calligraphy",
+      "count": 32
+    },
+    {
+      "name": "Rare Books",
+      "count": 30
+    },
+    {
+      "name": "Documents",
+      "count": 20
+    },
+    {
+      "name": "Textile",
+      "count": 9
+    }
+  ],
+  "crossTab": {
+    "Motif, symbol or subject": {
+      "Direct Translation": 652,
+      "Retention": 6,
+      "Generalization": 15,
+      "Omission": 20,
+      "Specification": 6
+    },
+    "Named reference": {
+      "Specification": 17,
+      "Retention": 42,
+      "Official Equivalent": 4,
+      "Direct Translation": 2,
+      "Substitution": 1,
+      "Omission": 24
+    },
+    "Work or document type": {
+      "Direct Translation": 108,
+      "Official Equivalent": 15
+    },
+    "Material or technique": {
+      "Direct Translation": 253,
+      "Official Equivalent": 17,
+      "Retention": 11,
+      "Specification": 11,
+      "Omission": 1
+    },
+    "Object form": {
+      "Direct Translation": 221,
+      "Retention": 80,
+      "Specification": 90
+    },
+    "Religious iconography": {
+      "Official Equivalent": 6,
+      "Direct Translation": 2,
+      "Retention": 4
+    }
+  },
+  "humanChecked": {
+    "yes": 50,
+    "no": 450
+  },
+  "termLinks": [
+    {
+      "zh": "印",
+      "en": "seal",
+      "category": "Object form",
+      "weight": 69
+    },
+    {
+      "zh": "圖",
+      "en": "scroll",
+      "category": "Work or document type",
+      "weight": 61
+    },
+    {
+      "zh": "玉",
+      "en": "Jade",
+      "category": "Material or technique",
+      "weight": 58
+    },
+    {
+      "zh": "銅",
+      "en": "Bronze",
+      "category": "Material or technique",
+      "weight": 47
+    },
+    {
+      "zh": "鏡",
+      "en": "mirror",
+      "category": "Object form",
+      "weight": 22
+    },
+    {
+      "zh": "五",
+      "en": "five",
+      "category": "Motif, symbol or subject",
+      "weight": 15
+    },
+    {
+      "zh": "碗",
+      "en": "Bowl",
+      "category": "Object form",
+      "weight": 15
+    },
+    {
+      "zh": "青瓷",
+      "en": "green glaze",
+      "category": "Material or technique",
+      "weight": 12
+    },
+    {
+      "zh": "帖",
+      "en": "letter",
+      "category": "Work or document type",
+      "weight": 10
+    },
+    {
+      "zh": "尊",
+      "en": "Zun wine vessel",
+      "category": "Object form",
+      "weight": 9
+    },
+    {
+      "zh": "瓶",
+      "en": "vase",
+      "category": "Object form",
+      "weight": 9
+    },
+    {
+      "zh": "白瓷",
+      "en": "white glaze",
+      "category": "Material or technique",
+      "weight": 9
+    },
+    {
+      "zh": "盒",
+      "en": "box",
+      "category": "Object form",
+      "weight": 9
+    },
+    {
+      "zh": "青花",
+      "en": "underglaze blue",
+      "category": "Material or technique",
+      "weight": 9
+    },
+    {
+      "zh": "佩",
+      "en": "pei pendant",
+      "category": "Object form",
+      "weight": 7
+    },
+    {
+      "zh": "定窯",
+      "en": "Ding ware",
+      "category": "Named reference",
+      "weight": 7
+    },
+    {
+      "zh": "畫琺瑯",
+      "en": "painted enamel",
+      "category": "Material or technique",
+      "weight": 7
+    },
+    {
+      "zh": "碗",
+      "en": "bowl",
+      "category": "Object form",
+      "weight": 7
+    },
+    {
+      "zh": "竹",
+      "en": "Bamboo",
+      "category": "Material or technique",
+      "weight": 7
+    },
+    {
+      "zh": "鏡",
+      "en": "Mirror",
+      "category": "Object form",
+      "weight": 7
+    },
+    {
+      "zh": "雙",
+      "en": "paired",
+      "category": "Motif, symbol or subject",
+      "weight": 7
+    },
+    {
+      "zh": "環",
+      "en": "ring",
+      "category": "Object form",
+      "weight": 6
+    },
+    {
+      "zh": "鼎",
+      "en": "Ding cauldron",
+      "category": "Object form",
+      "weight": 6
+    },
+    {
+      "zh": "劃花",
+      "en": "incised",
+      "category": "Material or technique",
+      "weight": 5
+    },
+    {
+      "zh": "壺",
+      "en": "Hu jar",
+      "category": "Object form",
+      "weight": 5
+    },
+    {
+      "zh": "嵌",
+      "en": "inlay",
+      "category": "Material or technique",
+      "weight": 5
+    },
+    {
+      "zh": "牡丹紋",
+      "en": "peony decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 5
+    },
+    {
+      "zh": "龍",
+      "en": "dragon",
+      "category": "Motif, symbol or subject",
+      "weight": 5
+    },
+    {
+      "zh": "四",
+      "en": "Four",
+      "category": "Motif, symbol or subject",
+      "weight": 4
+    },
+    {
+      "zh": "帖",
+      "en": "Letter",
+      "category": "Work or document type",
+      "weight": 4
+    },
+    {
+      "zh": "木",
+      "en": "wood",
+      "category": "Material or technique",
+      "weight": 4
+    },
+    {
+      "zh": "松",
+      "en": "pine",
+      "category": "Motif, symbol or subject",
+      "weight": 4
+    },
+    {
+      "zh": "松石",
+      "en": "turquoise",
+      "category": "Material or technique",
+      "weight": 4
+    },
+    {
+      "zh": "獸面紋",
+      "en": "animal-mask pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 4
+    },
+    {
+      "zh": "白瓷",
+      "en": "white porcelain",
+      "category": "Material or technique",
+      "weight": 4
+    },
+    {
+      "zh": "詩",
+      "en": "Poetry",
+      "category": "Work or document type",
+      "weight": 4
+    },
+    {
+      "zh": "金",
+      "en": "gold",
+      "category": "Material or technique",
+      "weight": 4
+    },
+    {
+      "zh": "鐘",
+      "en": "Zhong chime bell",
+      "category": "Object form",
+      "weight": 4
+    },
+    {
+      "zh": "雲紋",
+      "en": "cloud pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 4
+    },
+    {
+      "zh": "五",
+      "en": "Five",
+      "category": "Motif, symbol or subject",
+      "weight": 3
+    },
+    {
+      "zh": "六",
+      "en": "Six",
+      "category": "Motif, symbol or subject",
+      "weight": 3
+    },
+    {
+      "zh": "冊",
+      "en": "album",
+      "category": "Work or document type",
+      "weight": 3
+    },
+    {
+      "zh": "四",
+      "en": "four",
+      "category": "Motif, symbol or subject",
+      "weight": 3
+    },
+    {
+      "zh": "壺",
+      "en": "hu jar",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "尊",
+      "en": "Zun vessel",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "巨然",
+      "en": "juran",
+      "category": "Named reference",
+      "weight": 3
+    },
+    {
+      "zh": "掐絲",
+      "en": "cloisonné",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "李昭道",
+      "en": "li zhaodao",
+      "category": "Named reference",
+      "weight": 3
+    },
+    {
+      "zh": "杯",
+      "en": "Cup",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "洗",
+      "en": "water container",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "珊瑚",
+      "en": "coral",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "琺瑯",
+      "en": "enamel",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "璏",
+      "en": "scabbard slide",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "璧",
+      "en": "bi disc",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "瓶",
+      "en": "Vase",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "盒",
+      "en": "Box",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "盤",
+      "en": "Pan water vessel",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "石",
+      "en": "stone",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "絲",
+      "en": "silk",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "繪染",
+      "en": "painted and dyed",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "罐",
+      "en": "jar",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "耀州窯",
+      "en": "Yaozhou ware",
+      "category": "Named reference",
+      "weight": 3
+    },
+    {
+      "zh": "萬",
+      "en": "Myriad",
+      "category": "Motif, symbol or subject",
+      "weight": 3
+    },
+    {
+      "zh": "詩",
+      "en": "poetry",
+      "category": "Work or document type",
+      "weight": 3
+    },
+    {
+      "zh": "象牙",
+      "en": "Ivory",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "金",
+      "en": "Gold",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "銅",
+      "en": "Copper",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "鎏金",
+      "en": "Gilt",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "關仝",
+      "en": "guan tong",
+      "category": "Named reference",
+      "weight": 3
+    },
+    {
+      "zh": "雲",
+      "en": "cloud",
+      "category": "Motif, symbol or subject",
+      "weight": 3
+    },
+    {
+      "zh": "霽青",
+      "en": "cobalt blue glaze",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "青瓷",
+      "en": "celadon",
+      "category": "Material or technique",
+      "weight": 3
+    },
+    {
+      "zh": "魚",
+      "en": "fish",
+      "category": "Motif, symbol or subject",
+      "weight": 3
+    },
+    {
+      "zh": "鳥",
+      "en": "bird",
+      "category": "Motif, symbol or subject",
+      "weight": 3
+    },
+    {
+      "zh": "鼻煙壺",
+      "en": "snuff bottle",
+      "category": "Object form",
+      "weight": 3
+    },
+    {
+      "zh": "龍",
+      "en": "dragons",
+      "category": "Motif, symbol or subject",
+      "weight": 3
+    },
+    {
+      "zh": "龍紋",
+      "en": "dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 3
+    },
+    {
+      "zh": "三",
+      "en": "Three",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "三彩",
+      "en": "sancai glaze",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "九",
+      "en": "nine",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "俑",
+      "en": "figure",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "六",
+      "en": "six",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "千",
+      "en": "Thousand",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "印花",
+      "en": "impressed",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "國書",
+      "en": "Diplomatic Credential",
+      "category": "Work or document type",
+      "weight": 2
+    },
+    {
+      "zh": "圖",
+      "en": "Scroll",
+      "category": "Work or document type",
+      "weight": 2
+    },
+    {
+      "zh": "壺",
+      "en": "Flask",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "壺",
+      "en": "Hu wine vessel",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "壺",
+      "en": "pot",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "天青釉",
+      "en": "sky blue glaze",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "如意",
+      "en": "ruyi",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "宣和",
+      "en": "Hsuan-ho",
+      "category": "Named reference",
+      "weight": 2
+    },
+    {
+      "zh": "尊",
+      "en": "Zun",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "層巖叢樹",
+      "en": "Storied Mountains and Dense Forests",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "山鷓棘雀",
+      "en": "Blue Magpie and Thorny Shrubs",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "布",
+      "en": "cloth",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "形",
+      "en": "Jade pei pendant in the shape of a bird",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "文集",
+      "en": "anthology",
+      "category": "Work or document type",
+      "weight": 2
+    },
+    {
+      "zh": "李成",
+      "en": "li cheng",
+      "category": "Named reference",
+      "weight": 2
+    },
+    {
+      "zh": "杯",
+      "en": "cup",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "水盛",
+      "en": "water holder",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "漆",
+      "en": "lacquer",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "爐",
+      "en": "burner",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "獸面紋",
+      "en": "animal mask",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "玉",
+      "en": "jade",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "玻璃",
+      "en": "Glass",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "珌",
+      "en": "scabbard chape",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "琮",
+      "en": "cong",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "琺瑯彩",
+      "en": "falangcai painted enamels",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "環",
+      "en": "huan ring",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "番蓮紋",
+      "en": "Indian lotus decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "盆",
+      "en": "basin",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "盞",
+      "en": "Bowl",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "盤",
+      "en": "pan",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "硯",
+      "en": "Inkstone",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "硯",
+      "en": "inkstone",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "竹",
+      "en": "bamboo",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "簋",
+      "en": "Gui food container",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "紅釉",
+      "en": "red glaze",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "羅漢",
+      "en": "Lohan",
+      "category": "Religious iconography",
+      "weight": 2
+    },
+    {
+      "zh": "花口",
+      "en": "foliated",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "花鳥紋",
+      "en": "flower-and-bird",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "范寬",
+      "en": "fan kuan",
+      "category": "Named reference",
+      "weight": 2
+    },
+    {
+      "zh": "詩",
+      "en": "Poem",
+      "category": "Work or document type",
+      "weight": 2
+    },
+    {
+      "zh": "賦",
+      "en": "Ode",
+      "category": "Work or document type",
+      "weight": 2
+    },
+    {
+      "zh": "鈁",
+      "en": "Fang wine vessel",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "鈞窯",
+      "en": "Jun ware",
+      "category": "Named reference",
+      "weight": 2
+    },
+    {
+      "zh": "鉞",
+      "en": "yue",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "銅",
+      "en": "copper",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "鍍金",
+      "en": "Gilt",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "雁",
+      "en": "Geese",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "雕漆",
+      "en": "carved lacquer",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "韘",
+      "en": "she thumb ring",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "高足",
+      "en": "Stem",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "高足",
+      "en": "stem",
+      "category": "Object form",
+      "weight": 2
+    },
+    {
+      "zh": "鳳",
+      "en": "phoenix",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "鳳紋",
+      "en": "phoenix pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "黃居寀",
+      "en": "huang jucai",
+      "category": "Named reference",
+      "weight": 2
+    },
+    {
+      "zh": "黃筌",
+      "en": "huang chuan",
+      "category": "Named reference",
+      "weight": 2
+    },
+    {
+      "zh": "黑釉",
+      "en": "black ground",
+      "category": "Material or technique",
+      "weight": 2
+    },
+    {
+      "zh": "龍",
+      "en": "Dragon",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "龍紋",
+      "en": "dragons",
+      "category": "Motif, symbol or subject",
+      "weight": 2
+    },
+    {
+      "zh": "一族承",
+      "en": "Imperial Order for the Successive, Hereditary Xushun Duke Title of the Shen Duo Clan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "七言",
+      "en": "Seven-character Poetry",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "三",
+      "en": "three",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "三尊像",
+      "en": "Triad Statue",
+      "category": "Religious iconography",
+      "weight": 1
+    },
+    {
+      "zh": "上卷",
+      "en": "The Ladies' Book of Filial Piety",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "下曳杖",
+      "en": "Walking with a Staff Under Pines",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "世師表",
+      "en": "A Teacher for Ten Thousand Generations",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "世襲罔替誥命",
+      "en": "Imperial Order for the Successive, Hereditary Xushun Duke Title of the Shen Duo Clan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "中國",
+      "en": "Carpet with 'two lions playing with a ball' motif, China",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "中山私",
+      "en": "Bronze seal with inscription \"Zhongshan siyin”",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "中庵先生劉文簡公",
+      "en": "Collected Works of Master Zhong’an, Minister Liu Wenjian",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "主題",
+      "en": "Ritual Cloth with Ramayana Theme",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "乘槎",
+      "en": "Silver raft cup of \"Zhang Qian Riding a Raft\" with the mark of Zhu Bishan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "九",
+      "en": "Nine",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "乳丁紋",
+      "en": "Jade bi disc with embossment pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "乾隆",
+      "en": "Qianlong",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "二",
+      "en": "two",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "五彩",
+      "en": "wucai painted enamels",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "五彩",
+      "en": "wucai polychrome enamels",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "亞禽父乙",
+      "en": "Zun wine vessel with inscription \"Ya qin” dedicated to Fu Yi",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "亞醜□",
+      "en": "Zun wine vessel with inscription \"Ya chou\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "亞醜方",
+      "en": "Square gui food container with inscription \"Yachou\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "亞醜方",
+      "en": "Square zun wine vessel with inscription \"Ya chou\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "亭會友",
+      "en": "Meeting Friends in a Pavilion among Pines",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "人物",
+      "en": "Scholar",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "人物套球",
+      "en": "Ivory ball of concentric layers decorated with openwork figures",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "人物幾何紋伊卡禮儀用",
+      "en": "Ceremonial ikat cloth",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "人物紋",
+      "en": "Flask with figures decoration in underglaze blue",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "什件桌",
+      "en": "Argarwood portable folding curio table",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "仕女",
+      "en": "A Lady",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "仕女",
+      "en": "Painted pottery figure of a standing lady",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "仙菱花",
+      "en": "Foliated bronze mirror with four deities",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代人浣月",
+      "en": "Lunar Cleansing",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代人雪漁",
+      "en": "Fisherman on a Snowy Day",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代前蜀貫休畫",
+      "en": "Lohan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代南唐",
+      "en": "A Lady",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代南唐",
+      "en": "Seeking the Tao in Autumn Mountains",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代南唐",
+      "en": "Snowscape",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代南唐",
+      "en": "Storied Mountains and Dense Forests",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代南唐徐熙",
+      "en": "Wealth and Rank in Halls of Jade",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代後蜀",
+      "en": "Bamboo and Sparrows in Late Spring",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代後蜀",
+      "en": "Peonies",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代後蜀",
+      "en": "The Reading Lesson",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代梁",
+      "en": "Evening Colors over Autumn Mountains",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代梁",
+      "en": "Travelers in a Mountain Pass",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "代梁",
+      "en": "Waiting for the Ferry",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "仿古",
+      "en": "Jade pei pendant with dragon and phoenix pattern in archaistic style",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "伊眾之",
+      "en": "Bronze seal with inscription \"Yi Zhong zhi yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "伯定",
+      "en": "He spouted ewer of Bo Ding",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "佛坐像",
+      "en": "Gilt bronze Sakyamuni Buddha",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "佛鉢附皮",
+      "en": "Lapis lazuli alms bowl with leather case",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "佩",
+      "en": "pei",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "佩",
+      "en": "pendant",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "供單",
+      "en": "The Confession Record of Lin Shuangwen, the Capital City’s Key Criminal",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "倪瓚",
+      "en": "Ni Zan",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "假司馬",
+      "en": "Bronze seal with inscription “Jia sima yin”",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "像",
+      "en": "Figure of a Lokapala in sancai glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "像",
+      "en": "Inscribing a Portrait of Ni Zan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "像",
+      "en": "Pair of Lohan Paintings",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "像　軸",
+      "en": "Kuan-yin of Great Compassion",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "僧帽",
+      "en": "Monk-cap-shaped ewer in ruby red glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "儀禮要義",
+      "en": "Principal Meaning to The Book of Etiquette and Ceremony",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "元豐",
+      "en": "Yuan-feng Era",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "光緒三十年",
+      "en": "1904",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "兔毫",
+      "en": "Bowl with \"hare' s fur\" striations on a black ground, Jian ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "內填",
+      "en": "Lobed box decorated with happiness and longevity symbols and leaf scrolls in filigree metalwork and champlevé enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "內繪行旅",
+      "en": "Glass inside-painted snuff bottle decorated with a traveling scene",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "全書",
+      "en": "The Complete Almanac of Xikou from 1727, the 5th Year of the Yongzheng Era, the Great Qing Dynasty",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "八卦",
+      "en": "eight trigram",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "八角形片",
+      "en": "Jade octagonal plaque",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "具區林屋",
+      "en": "Forest Chamber Grotto at Juqu",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "兼",
+      "en": "Butter tea jar in cloisonné and painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "冠",
+      "en": "Jade Ornament in the Shape of Phoenix Crowned with Dragon",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "刀",
+      "en": "Jade knife",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "刀半成品改制",
+      "en": "Jade edged tablet",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "刺繡",
+      "en": "embroidery",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "前赤壁",
+      "en": "Former Ode on the Red Cliff",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "剔彩",
+      "en": "carved polychrome lacquer",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "剔紅",
+      "en": "Carved Red Lacquer",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "剔花",
+      "en": "carved decoration",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "劃花",
+      "en": "incised decoration",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "劉忠",
+      "en": "Bronze seal with inscription \"Liu Zhong\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "劉賓客",
+      "en": "Literary Collection of Liu Ping-k'o",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "劍",
+      "en": "Jade scabbard chape",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "劍",
+      "en": "Jade scabbard slide",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "劍",
+      "en": "Jade scabbard slides with animal pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "劍",
+      "en": "Lobed mirror with sword-and-dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "劍摽",
+      "en": "Jade scabbard chape",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "劍鐔",
+      "en": "Jade sword guard",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "加彩",
+      "en": "Painted",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "勒",
+      "en": "le ornament",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "動物紋",
+      "en": "Cloisonné animal-pattern dou vessel",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "勘書",
+      "en": "The Reading Lesson",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "勾",
+      "en": "Jade pei pendant in the shape of hooked cloud",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "勾連",
+      "en": "Jade bi disc with cloud scrolls pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "千利休",
+      "en": "Sen no Rikyū",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "卍」字",
+      "en": "Mirror with Swastika pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "南軒先生",
+      "en": "Literary Collection of Nan-hsüan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "博古花卉紋",
+      "en": "Bowl with impressed antique and flower pattern in bluish-white glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "博山",
+      "en": "Incense burner in boshan mountain shape",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "博山樽",
+      "en": "Amalgam-gilt zun wine vessel in boshan mountain shape",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "口執",
+      "en": "Ewer with dragon spout, Ding ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "古",
+      "en": "Old Tree and Flowing Stream",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "古裂",
+      "en": "Album of Ancient Textiles",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "史館檔傳稿與傳包",
+      "en": "Manuscripts and Packets from the Historiography Institute",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "各道府",
+      "en": "Atlas of the Administrative Divisions in Jiangnan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "同治",
+      "en": "T'ung-chih",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "名錄",
+      "en": "List",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "后坐像",
+      "en": "Portrait of Empress Liu",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "后坐像",
+      "en": "Seated Portrait of Ningzong’s Empress",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "君",
+      "en": "The Five Gentlemen of the Bamboo Grove",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "吳宮之",
+      "en": "Bronze seal with inscription \"Wu Gong zhi yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "周文矩",
+      "en": "zhou wenju",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "周禮疏",
+      "en": "Commentaries on the Rites of Chou",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "和歌短",
+      "en": "Waka tanzaku",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐",
+      "en": "Gibbons and Horses",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐",
+      "en": "Riding to a Lakeside Pavilion",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐",
+      "en": "River Sails and Lofty Buildings",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐",
+      "en": "The Five Gentlemen of the Bamboo Grove",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐",
+      "en": "The Loyang Tower",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐",
+      "en": "The Serpentine",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐人",
+      "en": "Emperor Yu Controlling the Waters",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐人春郊遊騎",
+      "en": "Traveling on Horseback on a Spring Outing",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐人畫雪景　軸",
+      "en": "Snowscape",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐吳道子寶積賓伽羅佛像　軸",
+      "en": "The Buddha of Accumulated Treasure and Incense",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "唐范瓊畫大悲",
+      "en": "Kuan-yin of Great Compassion",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "問道",
+      "en": "The Yellow Emperor Inquiring After the Tao",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "喜",
+      "en": "Magpies and Hare",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "嘉量",
+      "en": "Jialiang fine standard measure",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "器蓋",
+      "en": "Lid with cloud decoration in green glaze, Guan ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "國",
+      "en": "Gold-leaf Tributary Document from Siam",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "國王書信",
+      "en": "Letter from Emperor Qianlong to the King of the Netherlands",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "圓",
+      "en": "Dish in green glaze, Jun ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "圓",
+      "en": "Filled-in lacquer box with peony decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "圖",
+      "en": "Illustration",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "圖",
+      "en": "Painting",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "圖經",
+      "en": "Illustrated Text",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "圖表",
+      "en": "Atlas",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "圖說",
+      "en": "Illustrations and Descriptions",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "圭",
+      "en": "Gui",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "圭",
+      "en": "Gui Tablet",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "地圖",
+      "en": "Map",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "地盤樣",
+      "en": "Topographical Drawing",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "堂富貴",
+      "en": "Wealth and Rank in Halls of Jade",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "填",
+      "en": "Filled-in lacquer box with peony decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "增長",
+      "en": "Figure of a Lokapala in sancai glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "墨",
+      "en": "Bamboo in Monochrome Ink",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "墨",
+      "en": "Manual of Ink Bamboo",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "壇城",
+      "en": "Mandala",
+      "category": "Religious iconography",
+      "weight": 1
+    },
+    {
+      "zh": "壑",
+      "en": "Whispering Pines in Myriad Valleys",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "壺",
+      "en": "Ewer",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "壺",
+      "en": "Pot",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "壺",
+      "en": "ewer",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "壺",
+      "en": "hu",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "壺",
+      "en": "jar",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "壺",
+      "en": "pitcher",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "外出楠",
+      "en": "Argarwood portable folding curio table",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "外套",
+      "en": "Coat with gold embroidery",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "大元聖政國朝典章",
+      "en": "Dynastic Regulations for Sagacious Rule of the Great Yuan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "大典",
+      "en": "Vast Documents of the Yung-lo Era",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "大寶積",
+      "en": "Mahāratnakūṭa Sūtra",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "大清",
+      "en": "The Complete Almanac of Xikou from 1727, the 5th Year of the Yongzheng Era, the Great Qing Dynasty",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "大清國致大英國",
+      "en": "Diplomatic Credential Presented by the Great Qing Empire's Overseas Survey Envoy to the Great British Empire",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "大禹",
+      "en": "Emperor Yu",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "大藏經",
+      "en": "Tripitaka",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "天帝使者之",
+      "en": "Bronze seal with inscription \"Tiandi shizhe zhi yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "天王",
+      "en": "Lokapala",
+      "category": "Religious iconography",
+      "weight": 1
+    },
+    {
+      "zh": "天藍釉蟠桃",
+      "en": "Peach-shaped water holder with sky-blue glaze, Shiwan ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "太平有象瓷",
+      "en": "Zun in the form of an elephant of peace",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "奇峰",
+      "en": "Strange Peaks and Myriad Trees",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "奉使",
+      "en": "Illustrated Text of the Hsuan-ho Emissary to Korea",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "奏摺",
+      "en": "memorial",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "奏進番茉莉等物清單摺",
+      "en": "Memorial",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "女孝經",
+      "en": "Ladies' Book of Filial Piety",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "如來說法",
+      "en": "The Buddha Preaching the Law",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "如意",
+      "en": "Ruyi",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "姝乘",
+      "en": "Bowl with decoration of fairies on phoenixes in underglaze blue",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "嬌黃釉錐拱",
+      "en": "Tripod ding cauldron with animal-mask pattern in yellow glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "嬰兒枕",
+      "en": "Pillow in the shape of a recumbent child in white glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "嬰戲",
+      "en": "Bowl with children at play motif in underglaze blue",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "嬰祖丁",
+      "en": "Ding cauldron with inscription \"Ying zuding\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "子犯龢",
+      "en": "Zhong chime bell of Zifan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "孔氏",
+      "en": "Six Writings by Master K'ung",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "孟子",
+      "en": "the Book of Mencius",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "季平安",
+      "en": "Peace Throughout the Four Seasons",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "宋",
+      "en": "Blue Magpie and Thorny Shrubs",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "宋",
+      "en": "Fishing Boat on a Wintry River",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "宋",
+      "en": "Geese among Reeds",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "宋",
+      "en": "Level Plain and Wintry Trees",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "宋",
+      "en": "Sitting Alone by a Stream",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "宋",
+      "en": "Travelers",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "宗周",
+      "en": "Zhong chime bell of Zong Zhou",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "官出巡",
+      "en": "The Three Taoist Officials Making an Inspection Tour",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "官窯",
+      "en": "Guan ware",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "宮中檔",
+      "en": "Palace Memorials",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "宮樂",
+      "en": "A Palace Concert",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "家法書",
+      "en": "Calligraphy of the Four Song Masters",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "容膝齋",
+      "en": "Rongxi Studio",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "富春山居",
+      "en": "Dwelling in the Fuchun Mountains",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "寒林平野",
+      "en": "Level Plain and Wintry Trees",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "寒江釣艇　軸",
+      "en": "Fishing Boat on a Wintry River",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "寧宗",
+      "en": "Ningzong",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "寧波",
+      "en": "Ningbo",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "寶",
+      "en": "Carved-polychrome lacquer double-circle-shaped box",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "寶相花紋菱花",
+      "en": "Foliated Bronze Mirror with a Stylized Floral Design",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "寶相花紋葵花",
+      "en": "Lobed bronze mirror decorated with stylized flowers",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "寶相花菱花",
+      "en": "Foliated mirror decorated with stylized flowers",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "寶石紅釉",
+      "en": "ruby red glaze",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "尊",
+      "en": "Vase",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "尊",
+      "en": "zun wine vessel",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "對",
+      "en": "pair",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "小密摺",
+      "en": "Wang Hongxu Miniature Confidential Memorials",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "尚方」博局紋",
+      "en": "Shangfang TLV bronze mirror",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "層透花提食",
+      "en": "Ivory four-tiered food carrying case carved with openwork decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "屬",
+      "en": "Zun wine vessel in animal shape decorated with metal wire and turquoise inlay",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "屬膽",
+      "en": "Fang wine vessel with animal-mask ring handles and metal inner liner",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "山水人物小景",
+      "en": "Ivory miniature landscape decorated with figures",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "山水人物紋",
+      "en": "Meiping vase with landscape and figure decoration in underglaze blue",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "山莊",
+      "en": "Painting of Mountain Villa",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "嵌",
+      "en": "inlaid",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "巖關古寺",
+      "en": "Ancient Temple in a Mountain Pass",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "左將別部司馬",
+      "en": "Bronze seal with inscription \"Zuo jiang biebu sima\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "布",
+      "en": "Cloth",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "帖",
+      "en": "Album",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "平安何如奉橘",
+      "en": "Three Passages: Ping'an, Heru, and Fengju",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "年歲次丁未",
+      "en": "The Complete Almanac of Xikou from 1727, the 5th Year of the Yongzheng Era, the Great Qing Dynasty",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "年甲子」紫檀多寶",
+      "en": "“Myriad Cycles” Sandalwood Curio Boxes",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "年詔橢量",
+      "en": "Oval Liang Measure by imperial decree of 26th year",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "府屬地理輿",
+      "en": "Geographical Map of Ningbo Prefecture, Zhejiang",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "庫全書",
+      "en": "Complete Library of the Four Treasuries",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "康侯丰方",
+      "en": "Square Ding cauldron of Marquis of Kang",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "廿",
+      "en": "Oval Liang Measure by imperial decree of 26th year",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "弦紋",
+      "en": "Hu jar with linear pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "弦紋",
+      "en": "Hu jar with ring handles and linear pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "弩機",
+      "en": "Bronze crossbow trigger mechanism",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張□之",
+      "en": "Bronze seal with inscription \"Zhang X zhi yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張僧繇",
+      "en": "zhang sengyou",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "張充國",
+      "en": "Bronze seal with inscription \"Zhang Chongguo yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張可",
+      "en": "Bronze seal with inscription \"Zhang Ke\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張宗私",
+      "en": "Bronze seal with inscription \"Zhang Zong siyin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張武",
+      "en": "Bronze seal with inscription \"Zhang Wu\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張聖之",
+      "en": "Bronze seal with inscription \"Zhang Sheng zhi yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張護私",
+      "en": "Bronze seal with inscription \"Zhang Hu siyin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張輔之",
+      "en": "Bronze seal with inscription \"Zhang Fu zhi yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張輔私",
+      "en": "Bronze seal with inscription \"Zhang Fu siyin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張逢時",
+      "en": "Bronze seal with inscription \"Zhang Fengshi yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "張騫",
+      "en": "Zhang Qian",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "強弩都尉章",
+      "en": "Bronze seal with inscription \"Qiangnu duwei zhang\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "形",
+      "en": "Jade cong-shaped pei pendant",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "形",
+      "en": "Jade pei pemdamt in the shape of she thumb ring",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "形",
+      "en": "Jade pei pendant in the shape of hooked cloud",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "形",
+      "en": "碧玉金絲盤",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "形管",
+      "en": "Jade cong-shaped tube",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "後將軍假司馬",
+      "en": "Bronze seal with inscription “Hou jiangjun jia sima”",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "得勝",
+      "en": "Illustration of Victory: Archives of the Grand Council",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "御筆",
+      "en": "Jade album of Imperial manual script on royal lecture",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "御論",
+      "en": "Jade album of Imperial manual script on royal lecture",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "志野鐵繪",
+      "en": "Tea bowl with underglaze iron tortoise shell motif, entitled Haru Nishiki Shino type",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "快雪時晴",
+      "en": "Timely Clearing after Snowfall",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "憶歌",
+      "en": "Transcribing My Songs on Five Recollections",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "應真",
+      "en": "Lohan",
+      "category": "Religious iconography",
+      "weight": 1
+    },
+    {
+      "zh": "懷錶",
+      "en": "Gilt copper pocket watch in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "戲球紋",
+      "en": "Carpet with 'two lions playing with a ball' motif, China",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "扁",
+      "en": "Flat ping wine vessel with triangular cloud pattern and silver inlay",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "手",
+      "en": "Kuan-yin of a Thousand Arms and Eyes",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "托",
+      "en": "Saucer in green glaze, Longauan ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "折沿",
+      "en": "Angled-rim",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "折腰",
+      "en": "Angled-waist dish in white glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "拼",
+      "en": "Patchwork Talismanic Coat",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "掐絲",
+      "en": "Cloisonné",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "掛飾",
+      "en": "Palampore with Tree of Life motif",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "掛飾",
+      "en": "Palampore with bird and flower motifs",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "採",
+      "en": "Picking Lotuses",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "描金",
+      "en": "gold tracing",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "描金",
+      "en": "in gold",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "摺疊",
+      "en": "Argarwood portable folding curio table",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "播喴",
+      "en": "\"Bovet\" pocket watch inlaid with pearl and decoration in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "擣",
+      "en": "Preparing Clothes",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "政和",
+      "en": "Ding cauldron with inscription of Zhenghe period",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "散",
+      "en": "Pan water vessel of San",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "文會",
+      "en": "Literary Gathering",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "文集",
+      "en": "Anthology",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "文集",
+      "en": "Collected Works",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "新刊校定集注杜",
+      "en": "New Revised Imprint of Du Fu's Poetry with Annotations",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "新刊淮南鴻烈解",
+      "en": "New Imprint of the Grand and Illuminous Explication of Huai-nan-tzu",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "方座",
+      "en": "Gui food container on a square base with phoenix pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "早春",
+      "en": "Early Spring",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "明心」瑞獸紋",
+      "en": "Mingxin mirror decorated with mythical animals",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "明心」瑞花紋",
+      "en": "Mingxin mirror decorated with auspicious flowers",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "易繫",
+      "en": "Commentary on the Book of Changes",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "春",
+      "en": "Ch'in",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "春山行旅",
+      "en": "Traveling through Mountains in Spring",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "春秋集註",
+      "en": "Collected Annotations for Spring and Autumn Annals",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "昭德先生郡齋讀書志",
+      "en": "Memoirs of Master Chao-te's Readings in the Chun Studio",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "晉率善氐仟長",
+      "en": "Bronze seal with inscription “Jin shuaishan di qianzhang”",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "晉率善羌佰長",
+      "en": "Bronze seal with inscription “Jin shuaishan di qianzhang”",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "晦庵先生",
+      "en": "Anthology of Works by Master Zhu Xi",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "景",
+      "en": "Artificial planter with a coral carving of the planetary deity Kuixing",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "暹羅",
+      "en": "Siam",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "曲江",
+      "en": "The Serpentine",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "書",
+      "en": "Calligraphing Poetry",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "書",
+      "en": "Essay on Calligraphy",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "書",
+      "en": "The Ladies' Book of Filial Piety",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "書七言律",
+      "en": "Regulated Verse in Seven Characters",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "書尺牘",
+      "en": "A Letter",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "書晚節堂",
+      "en": "Ode on the Wanjie Hall",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "書趵突泉",
+      "en": "Poetry on the Baotu Waterfall",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "書集義精要",
+      "en": "Essentials to the Collected Meaning of The Four Books",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "書黃州寒食",
+      "en": "The Cold Food Observance",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "曾祖父母誥命",
+      "en": "Imperial Orders for Wang De-lu’s Great-Grandparents",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "會試題",
+      "en": "Metropolitan Examination",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "月宮菱花",
+      "en": "Foliated bronze mirror decorated with Moon Palace",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "朝梁",
+      "en": "Snowy Mountains and Red Trees",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "朱回",
+      "en": "Bronze seal with inscription \"Zhu Hui\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "朱碧山款",
+      "en": "Silver raft cup of \"Zhang Qian Riding a Raft\" with the mark of Zhu Bishan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "李",
+      "en": "Bronze seal with inscription \"Li Zun siyin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "李思訓",
+      "en": "li sixun",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "李福",
+      "en": "Bronze seal with inscription \"Li Fu\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "李脩之",
+      "en": "Bronze seal with inscription \"Li Xiu zhi yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "李褒私",
+      "en": "Bronze seal with inscription \"Li Bao siyin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "李譚",
+      "en": "Bronze seal with inscription \"Li Tan\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "杯",
+      "en": "chalice",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "東坡",
+      "en": "Su Dongpo",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "東虛唯",
+      "en": "Bronze seal with inscription \"Dong Xuwei yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "松圖",
+      "en": "pine",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "枕",
+      "en": "Ruyi-shaped pillow with sky blue glaze and purple spots, Jun ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "林",
+      "en": "The Five Gentlemen of the Bamboo Grove",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "林爽文",
+      "en": "Lin Shuangwen",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "柄",
+      "en": "Flower Shaped Bowl with Two Bud Shaped Handles, Mughal Empire, India",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "柳毅傳書故事",
+      "en": "Mirror inscribed with a decoration of the tale of Liu Yi",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "根雕馬上封侯",
+      "en": "Bamboo-root carving of a well-wishing monkey riding on horse",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "格子 附珍玩27件",
+      "en": "Red sandalwood curio box with bamboo-veneered decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "梅",
+      "en": "plum",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "梨形",
+      "en": "Pear-shaped teapot with dragon and cloud decoration in underglaze blue",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "梵像",
+      "en": "Scroll of Buddhist Images",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "棗形茶末盒",
+      "en": "Natsume-Form Tea Powder Container",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "槎",
+      "en": "Silver raft cup of \"Zhang Qian Riding a Raft\" with the mark of Zhu Bishan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "橢圓",
+      "en": "Oval dish with light bluish-green glaze, Ru ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "橫秀嶺",
+      "en": "Cloud-girdled Peaks",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "櫻蒔繪方形套",
+      "en": "Set of Japanese maki-e lacquer box with cherry blossom decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "歸去來",
+      "en": "The Homecoming Ode",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "毛公",
+      "en": "Ding cauldron of Duke Mao",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "毯",
+      "en": "Carpet",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "水注",
+      "en": "kendi",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "永樂",
+      "en": "Yongle",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "永樂",
+      "en": "Yung-lo Era",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "江上",
+      "en": "A Letter by the River",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "江亭山色",
+      "en": "Riverside Pavilion and Mountain Hues",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "江南",
+      "en": "Jiangnan",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "江帆山市",
+      "en": "River Boats and Mountain Town",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "江帆樓閣　軸",
+      "en": "River Sails and Lofty Buildings",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "江行初雪",
+      "en": "Early Snow on the River",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "沈鐸",
+      "en": "Shen Duo",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "治水",
+      "en": "Emperor Yu Controlling the Waters",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "波曲紋方",
+      "en": "Square hu jar with wave pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "洋彩",
+      "en": "fen-ts'ai rose enamels",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "洗",
+      "en": "Washer",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "洗",
+      "en": "basin",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "洗",
+      "en": "xi washing basin",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "洗",
+      "en": "xi water vessel",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "洛神",
+      "en": "Nymph of the Luo River",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "洛陽樓",
+      "en": "The Loyang Tower",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "流泉",
+      "en": "Old Tree and Flowing Stream",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "浙江",
+      "en": "Zhejiang",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "海屋添籌",
+      "en": "Mirror with auspicious imagery of longevity",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "海獸葡萄紋",
+      "en": "Bronze mirror decorated with ocean-animals and grapevines",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "海獸葡萄紋",
+      "en": "Bronze mirror with lions and grapevines",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "海獸葡萄紋",
+      "en": "Mirror with grape-and-sea creature design",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "淳于德",
+      "en": "Bronze seal with inscription \"Chun Yude yin”",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "清寧宮",
+      "en": "Qingning Palace",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "清高宗",
+      "en": "Qianlong",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "游",
+      "en": "Revolving vase decorated with swimming goldfish and gold tracing on cobalt blue glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "湖亭遊騎　軸",
+      "en": "Riding to a Lakeside Pavilion",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "溪口",
+      "en": "Xikou",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "溪山清遠",
+      "en": "Pure Distance of Mountains and Streams",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "溪山秋色",
+      "en": "The Autumn Colors of Mountains and Stream",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "溪鳧",
+      "en": "Wild Duck by a River",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "溫",
+      "en": "Lotus-shaped warming bowl in light bluish-green glaze, Ru ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "滕昌祐",
+      "en": "teng changyou",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "滿文原檔",
+      "en": "Archives in Old Manchu",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "滿文實錄",
+      "en": "Manchu Veritable Records",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "潑墨仙人",
+      "en": "Immortal in Splashed Ink",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "火鐮盒",
+      "en": "flint case",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "灰陶",
+      "en": "grey pottery",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "無用師",
+      "en": "Master Wuyong Scroll",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "無當突敶司馬",
+      "en": "Bronze seal with inscription \"Wudang tuzhen sima\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "無紋水仙",
+      "en": "Narcissus basin with bluish-green glaze Ru ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "燕",
+      "en": "swallows pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "燭臺",
+      "en": "Candlestick",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "燭臺",
+      "en": "candlestick",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "燭長調",
+      "en": "Gold chalice of eternal stability, Jade candlestick of \"Yuzhu changdiao",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "爵",
+      "en": "jue",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "父辛",
+      "en": "Zun wine vessel with inscription \"Fu xin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "爾雅",
+      "en": "Erh-ya",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "片花卉紋",
+      "en": "Copper snuff bottle with Japanese maki-e lacquer and floral pattern in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "版",
+      "en": "Jade edged tablet",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "版畫",
+      "en": "Illustration of Victory: Archives of the Grand Council",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "牡丹",
+      "en": "peony",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "牡丹",
+      "en": "peony decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "牧馬",
+      "en": "Pasturing Horses",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "犧",
+      "en": "Zun wine vessel in animal shape decorated with metal wire and turquoise inlay",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "狩獵紋",
+      "en": "Hu wine vessel with hunting scene pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "狻猊葡萄",
+      "en": "Mirror decorated with lions and grapevines",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "猴",
+      "en": "Jade ornament with deer-and-monkey motif",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "猿馬　軸",
+      "en": "Gibbons and Horses",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "獅",
+      "en": "lions",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "獸",
+      "en": "Zhong wine vessel with animal-ring handles",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "獸紋",
+      "en": "Jade scabbard slides with animal pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "獸耳方",
+      "en": "Square hu jar with animal-ring handles",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "獸面紋",
+      "en": "animal mask design",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "獸面紋",
+      "en": "animal mask pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "獻侯",
+      "en": "Ding cauldron of Marquis of Xian",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "王□",
+      "en": "Bronze seal with inscription \"Wang X yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "王□之",
+      "en": "Bronze seal with inscription \"Wang X zhi yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "王崇私",
+      "en": "Bronze seal with inscription \"Wang hong si yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "王得祿",
+      "en": "Wang De-lu",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "王護私",
+      "en": "Bronze seal with inscription \"Wang Hu siyin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "王鴻緒",
+      "en": "Wang Hongxu",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "珠峰翠",
+      "en": "Nine Pearly Peaks in Green",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "珩",
+      "en": "heng ornament",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "琫",
+      "en": "sword guard",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "琮",
+      "en": "Cong Tube",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "琴",
+      "en": "Ch'in",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "琴書集成",
+      "en": "Yongle Collection of Qin Books",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "琴棋書畫學士",
+      "en": "Gourd-shaped vase with \"scholars of various talents\" motif in underglaze blue",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "琺瑯",
+      "en": "Cloisonné",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "琺瑯彩",
+      "en": "falangcai polychrome enamels",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "瑗",
+      "en": "yuan ring",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "瑞氣清芬",
+      "en": "碧玉金絲盤",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "璜",
+      "en": "huang ornament",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "環",
+      "en": "huan",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "瓣花紋",
+      "en": "Bronze mirror with four-petalled flower pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "瓦紋",
+      "en": "Lid of dou food container with groove pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "瓷青山水",
+      "en": "Bowl decorated with blue landscape in falangcai painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "甌永固",
+      "en": "Gold chalice of eternal stability, Jade candlestick of \"Yuzhu changdiao",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "生命之樹紋",
+      "en": "Palampore with Tree of Life motif",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "甲紋茶",
+      "en": "Tea bowl with underglaze iron tortoise shell motif, entitled Haru Nishiki Shino type",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "畫",
+      "en": "Lohan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "畫",
+      "en": "Painting Catalogue of the Hsuan-ho Collection",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "畫元世祖出獵",
+      "en": "Khubilai Khan Hunting",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "畫天師",
+      "en": "Portrait of the Heavenly Master",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "畫山腰樓觀",
+      "en": "Buildings on a Mountainside",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "畫山谿待渡",
+      "en": "Waiting for the Ferry",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "畫關山行旅　軸",
+      "en": "Travelers in a Mountain Pass",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "白菜",
+      "en": "Jadeite Cabbage, in a cloisonne flowerpot",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "白陶",
+      "en": "White pottery",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "百",
+      "en": "hundred",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "百鹿圖",
+      "en": "\"One hundred deer\" motif",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "皇后朝冠",
+      "en": "A Set of Golden Phoenix Ornaments for the Empress’ Court Hat",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "皇清職貢",
+      "en": "Illustrated Tributes to the Imperial Ch'ing",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "盉",
+      "en": "He",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "盤",
+      "en": "Dish",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "盤",
+      "en": "Plate",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "盤",
+      "en": "dish",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "盨",
+      "en": "Xu food container",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "真宗",
+      "en": "Zhenzong",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "眼觀世音",
+      "en": "Kuan-yin of a Thousand Arms and Eyes",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "石",
+      "en": "Stone",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "石灣窯",
+      "en": "Shiwan ware",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "碟",
+      "en": "Dish",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "碟",
+      "en": "dish",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "碟",
+      "en": "saucer",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "碧玉",
+      "en": "green jade",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "祖乙",
+      "en": "Zun wine vessel of Zu Yi",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "神人",
+      "en": "Jade deity",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "神獸",
+      "en": "Jade Divine Beast",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "祭姪文稿",
+      "en": "Draft of a Requiem for My Nephew",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "福壽卷草紋瓣式",
+      "en": "Lobed box decorated with happiness and longevity symbols and leaf scrolls in filigree metalwork and champlevé enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "福壽家安」菱花",
+      "en": "Fushou Jiaan foliated mirror",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "福紋蓋",
+      "en": "Lidded jar with happiness-character pattern in gold on a red ground",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "禮儀用",
+      "en": "Ritual Cloth with Ramayana Theme",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "私",
+      "en": "Bronze seal with inscription \"Li Zun siyin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "秉燭夜遊",
+      "en": "Evening Outing by Torchlight",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "秋卉草蟲",
+      "en": "Plants-and-Insects, Autumn Blossoms",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "秋塘",
+      "en": "Pair of Rustic Geese on an Autumn Islet",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "秋山",
+      "en": "Autumn Mountains",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "秋山問道",
+      "en": "Seeking the Tao in Autumn Mountains",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "秋山晚翠　軸",
+      "en": "Evening Colors over Autumn Mountains",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "秋庭戲嬰",
+      "en": "Children at Play in an Autumn Garden",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "秋林群",
+      "en": "Herd of Deer in an Autumnal Grove",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "秋鷹",
+      "en": "Hawk in Autumn",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "秘色",
+      "en": "Celadon",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "穿帶",
+      "en": "Copper string-joined stacked box with cloud pattern on a black ground in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "穿帶",
+      "en": "Porcelain vase with loops in white glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "童子戲鵝",
+      "en": "Jade bridal cape pendant with decoration of youngster playing with goose",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "端",
+      "en": "Duan inkstone with mottled texture and decoration of dragons and clouds",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "端",
+      "en": "Inkstone featuring figure of Su Dongpo, with Carved Red Lacquer Box",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "笄",
+      "en": "hairpin",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "笠屐",
+      "en": "Inkstone featuring figure of Su Dongpo, with Carved Red Lacquer Box",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "筆筒",
+      "en": "Bamboo brush holder carved with a woman reading letter",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "管",
+      "en": "Jade circular ornament",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "節式",
+      "en": "Glass bamboo-shaped snuff bottle in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "篆書",
+      "en": "Five-character Couplet in Seal Script",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "簋",
+      "en": "gui food container",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "簡化",
+      "en": "Zun wine vessel with stylized animal-mask pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "粉地",
+      "en": "Bowl with Indian lotus decoration on a carved pink ground in falangcai painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "粉彩",
+      "en": "fencai painted enamels",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "粉彩",
+      "en": "fencai polychrome enamels",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "系璧",
+      "en": "bi pendant",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "紀豐",
+      "en": "Bronze seal with inscription \"Ji Feng\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "紅",
+      "en": "Hu jar with copper inlay and animal-mask ring handles",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "紅地",
+      "en": "Lidded jar with happiness-character pattern in gold on a red ground",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "紙槌",
+      "en": "Mallet-shaped vase in celadon glaze, Longquan ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "素",
+      "en": "Bronze mirror",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "素敦蓋",
+      "en": "Lid of dui food container",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "紫",
+      "en": "Bowl with purple red glaze, Jun ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "紫地",
+      "en": "Box with flower and bird decoration on a purple ground in fencai painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "紫斑",
+      "en": "Bowl with sky blue glaze and purple splashes, Jun ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "紫斑",
+      "en": "Ruyi-shaped pillow with sky blue glaze and purple spots, Jun ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "紫檀",
+      "en": "Red sandalwood curio box with bamboo-veneered decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "紫檀多寶格方匣 附珍玩32件",
+      "en": "Red sandalwood square curio box",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "紫砂",
+      "en": "zisha",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "紫芝仙壽",
+      "en": "Grape Myrtle and Fungus",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "經",
+      "en": "Book",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "經",
+      "en": "Sutra",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "經",
+      "en": "Sūtra",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "經筵",
+      "en": "royal lecture",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "綠",
+      "en": "Bronze axe",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "綠",
+      "en": "Zun wine vessel in animal shape decorated with metal wire and turquoise inlay",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "綠地",
+      "en": "Flower-shaped vase with fish and dragon on a green ground",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "緙絲",
+      "en": "tapestry",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "線",
+      "en": "Coat with gold embroidery",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "縣妀",
+      "en": "Gui food container of Xuan Ji",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "繭形",
+      "en": "Cocoon-shaped black pottery jar",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "續順公",
+      "en": "Imperial Order for the Successive, Hereditary Xushun Duke Title of the Shen Duo Clan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "纍",
+      "en": "Lobed box decorated with happiness and longevity symbols and leaf scrolls in filigree metalwork and champlevé enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "缾",
+      "en": "ping wine vessel",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "罍",
+      "en": "Lei",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "羅摩衍那",
+      "en": "Ramayana",
+      "category": "Religious iconography",
+      "weight": 1
+    },
+    {
+      "zh": "翠玉",
+      "en": "Jadeite",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "者減",
+      "en": "Zhong chime bell of Zhe Jian",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "耳",
+      "en": "Vase with phoenix-shaped handles in celadon glaze, Longquan ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "耳扁",
+      "en": "Flask with figures decoration in underglaze blue",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "耳扁",
+      "en": "Flask with handles",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "耳敦",
+      "en": "Dui food container with rings",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "耳飾玦",
+      "en": "Jue earring",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "聖祖御筆書",
+      "en": "A Teacher for Ten Thousand Generations",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "肉形",
+      "en": "Meat-shaped Stone",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "胎",
+      "en": "Copper snuff bottle with Japanese maki-e lacquer and floral pattern in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "胎",
+      "en": "Copper string-joined stacked box with cloud pattern on a black ground in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "胎",
+      "en": "Copper vase with coiled dragons and peony decoration on a yellow ground in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "胎",
+      "en": "Glass bamboo-shaped snuff bottle in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "臨十七",
+      "en": "Free-copy of the Shih-ch’i tieh",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "臨流獨坐",
+      "en": "Sitting Alone by a Stream",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "臨閣",
+      "en": "Copy of the Pavilion Modelbooks in Running Script",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "自敘",
+      "en": "Autobiography",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "自書",
+      "en": "Transcribing My Songs on Five Recollections",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "致中峰和尚尺牘",
+      "en": "Letter to Abbot Zhongfeng",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "致原伯知府尺牘",
+      "en": "Letter to Prefect Yuanbo",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "致希聲吾英友尺牘並七言",
+      "en": "Authentic Works by the Four Song Masters: Letter to My Friend Xisheng with a Seven-Character Poem",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "致會之知郡尺牘",
+      "en": "Letter to the Commandery Administrator Huizhi",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "致杜君長官尺牘",
+      "en": "Letter to Officer-Gentleman Tu",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "致荷",
+      "en": "Letter from Emperor Qianlong to the King of the Netherlands",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "臺灣",
+      "en": "Taiwan",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "舞",
+      "en": "Bronze mirror with crane decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "舟",
+      "en": "Dragon Boats",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "般若波羅蜜",
+      "en": "Diamond Sutra",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "花",
+      "en": "Songhua inkstone with coiling chi-dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "花卉紋",
+      "en": "Candlestick with floral decoration in underglaze blue",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "花式",
+      "en": "Flower-shaped vase with fish and dragon on a green ground",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "花插",
+      "en": "Jade flower-holder in the Shape of Fish-Creature",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "花溪漁隱",
+      "en": "Recluse on a Flowering Stream",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "花紋",
+      "en": "White bowl with incised lotus pattern, Ding ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "花蕾形",
+      "en": "Flower Shaped Bowl with Two Bud Shaped Handles, Mughal Empire, India",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "花鳥紋",
+      "en": "flower and bird decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "英人漢字稟",
+      "en": "Chinese Letter from a British Gentleman",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "范文正公集",
+      "en": "Literary Collection of Fan Zhongyan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "茶葉末釉",
+      "en": "tea-dust glaze",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "荷葉",
+      "en": "Jade Brush Wash in the Shape of Lotus Leaf",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "菩薩",
+      "en": "bodhisattva",
+      "category": "Religious iconography",
+      "weight": 1
+    },
+    {
+      "zh": "菱花",
+      "en": "Foliated Bronze Mirror",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "菱花",
+      "en": "Foliated bronze mirror decorated with a cloud-and-dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "菱花",
+      "en": "Foliated mirror with paired dragons pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "萬",
+      "en": "Ten Thousand",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "萬",
+      "en": "myriad",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "葉表文",
+      "en": "Gold-leaf Tributary Document from Siam",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "葫蘆",
+      "en": "Gourd-shaped vase with \"scholars of various talents\" motif in underglaze blue",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "葫蘆式把",
+      "en": "Guard-shaped pitcher with white glaze, Ding ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "葵花",
+      "en": "Lobed bronze mirror with paired birds",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "葵花",
+      "en": "Lobed mirror with sword-and-dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "葵花式",
+      "en": "Hibiscus-shaped",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "葵花式",
+      "en": "hibiscus-shaped",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "蒔繪",
+      "en": "Copper snuff bottle with Japanese maki-e lacquer and floral pattern in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蓋",
+      "en": "Lid of dou food container with groove pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蓮",
+      "en": "lotus pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蓮圖",
+      "en": "lotus",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蓮花式",
+      "en": "Lotus-shaped",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "蓮花生大士",
+      "en": "Padmasambhava",
+      "category": "Religious iconography",
+      "weight": 1
+    },
+    {
+      "zh": "藏文、滿文",
+      "en": "Tripitaka in Tibetan / Tripitaka in Manchu",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蘆",
+      "en": "Geese among Reeds",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蘭",
+      "en": "orchid",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "虎紋",
+      "en": "Jade pei pendant in the shape of a tiger",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蜀素",
+      "en": "On Sichuan Silk",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "螭",
+      "en": "chi-dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "螭紋",
+      "en": "chi-dragon",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "螭紋",
+      "en": "chi-dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蟠",
+      "en": "Copper vase with coiled dragons and peony decoration on a yellow ground in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蟠",
+      "en": "Pan water vessel with coiling dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蟠",
+      "en": "Songhua inkstone with coiling chi-dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蟠夔紋",
+      "en": "Hu jar with coiling kui-dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蟠夔紋",
+      "en": "Pan water vessel with coiling kui-dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蟠夔紋",
+      "en": "Zun wine vessel with coiling kui-dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蟠虺紋",
+      "en": "Ding cauldron with coiled hui-snake pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蟠虺紋瓠形",
+      "en": "Gourd-shaped hu jar with interlaced hui-snake pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "蟬",
+      "en": "cicada",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "行旅",
+      "en": "Travelers",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "行書",
+      "en": "Copy of the Pavilion Modelbooks in Running Script",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "衣",
+      "en": "Coat",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "衣",
+      "en": "coat",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "補",
+      "en": "The Ladies' Book of Filial Piety",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "親政詔",
+      "en": "Edicts: Edict for the Personal Rule of the T'ung-chih Emperor",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "觀音",
+      "en": "Kuan-yin",
+      "category": "Religious iconography",
+      "weight": 1
+    },
+    {
+      "zh": "角",
+      "en": "Flat ping wine vessel with triangular cloud pattern and silver inlay",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "角形",
+      "en": "Jade Horn-shaped Cup",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "觚",
+      "en": "Gu wine",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "解京要犯",
+      "en": "The Confession Record of Lin Shuangwen, the Capital City’s Key Criminal",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "觿",
+      "en": "Xi Bodkin",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "言聯",
+      "en": "Five-character Couplet in Seal Script",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "記",
+      "en": "Record",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "註疏解",
+      "en": "Exegeses",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "詔書",
+      "en": "Edict",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "譜",
+      "en": "Catalogue",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "譜",
+      "en": "Manual",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "譜",
+      "en": "manual",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "谿山行旅",
+      "en": "Travelers Among Mountains and Streams",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "豆",
+      "en": "dou food container",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "豆",
+      "en": "dou vessel",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "象鼻神人管銎",
+      "en": "Bronze shafthole axe",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "豬",
+      "en": "Jade Pig-dragon",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "赤壁",
+      "en": "The Red Cliff",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "起居注",
+      "en": "Archives of the Diary-keeper",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "軒轅",
+      "en": "Yellow Emperor",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "轉",
+      "en": "Red sandalwood curio box with bamboo-veneered decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "轉心",
+      "en": "Revolving vase decorated with swimming goldfish and gold tracing on cobalt blue glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "轉心套",
+      "en": "Vase with rotating interior and openwork of eight trigram and ruyi motifs in yellow ground and fencai polychrome enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "辟邪",
+      "en": "Jade Pi-Hsieh, auspicious beast",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "辭",
+      "en": "Ode",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "辭",
+      "en": "ode",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "連",
+      "en": "Conjoined jade rings",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "連",
+      "en": "Six conjoined vases in tea-dust glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "遊禽菱花",
+      "en": "Foliated bronze mirror with waterfowl",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "遊禽菱花",
+      "en": "Foliated mirror decorated with waterfowl",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "遠宦",
+      "en": "Yuanhuan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "邢季𣬐",
+      "en": "Zun wine vessel of Xing Ji Shi",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "部曲將",
+      "en": "Bronze seal with inscription “Bu qujiang yin”",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "酥油茶",
+      "en": "Butter tea jar in cloisonné and painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "醉翁亭",
+      "en": "Record of the Pavilion of the Drunken Old Man",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "釉",
+      "en": "Bowl with copper red glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "釉",
+      "en": "Bowl with paired dragons in cobalt blue glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "釉白裡",
+      "en": "Cup in cobalt blue glaze and white interior",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "釋迦牟尼",
+      "en": "Sakyamuni",
+      "category": "Religious iconography",
+      "weight": 1
+    },
+    {
+      "zh": "重修臺郡各建築",
+      "en": "Illustrations and Descriptions of Reconstructed Buildings in Taiwan Prefecture",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "金剛",
+      "en": "vajra",
+      "category": "Religious iconography",
+      "weight": 1
+    },
+    {
+      "zh": "金絲",
+      "en": "Gold Tracery",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "鉞",
+      "en": "yue axe",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "鉤連乳丁紋羊首",
+      "en": "Lei wine vessel decorated with ram-head high relief and knob decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "銀",
+      "en": "Silver",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "銀",
+      "en": "silver",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "銅",
+      "en": "bronze",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "銘「春錦",
+      "en": "Tea bowl with underglaze iron tortoise shell motif, entitled Haru Nishiki Shino type",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鋪首",
+      "en": "Fang wine vessel with animal-mask handles",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鋪首銜",
+      "en": "Fang wine vessel with animal-mask ring handles",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鋪首銜",
+      "en": "Hu jar with animal-mask ring handles",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鋪首銜",
+      "en": "Hu jar with copper inlay and animal-mask ring handles",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鍾",
+      "en": "Zhong wine vessel with animal-ring handles",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鎏金",
+      "en": "gilt",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "鎮尺",
+      "en": "Jade paperweight",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鏤空",
+      "en": "openwork",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "鏤空",
+      "en": "openwork design",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "鐘",
+      "en": "zhong",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "鑲",
+      "en": "Red sandalwood curio box with bamboo-veneered decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鑲嵌",
+      "en": "inlaid",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "鑲珠懷錶",
+      "en": "\"Bovet\" pocket watch inlaid with pearl and decoration in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "長春",
+      "en": "Bamboo and Sparrows in Late Spring",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "開光",
+      "en": "panels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "閭遂成",
+      "en": "Bronze seal with inscription \"Lü Suicheng\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "閻立本",
+      "en": "yan liben",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "陳",
+      "en": "Bronze seal with inscription “Chen Feng”",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "陳建私",
+      "en": "Bronze seal with inscription “Chen Jian siyin”",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雀　軸",
+      "en": "Bamboo and Sparrows in Late Spring",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雍正",
+      "en": "Yongzheng Era",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "雕",
+      "en": "Ivory ball of concentric layers decorated with openwork figures",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雕",
+      "en": "Ivory four-tiered food carrying case carved with openwork decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雕",
+      "en": "Ivory miniature landscape decorated with figures",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雕橄欖核舟",
+      "en": "Carved olive-pit of miniature boat decorated with the Ode to the Red Cliff on the bottom",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雕窺簡",
+      "en": "Bamboo brush holder carved with a woman reading letter",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雕荷葉式",
+      "en": "Bamboo water holder carved in the shape of a lotus leaf",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雙",
+      "en": "Pair",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雙",
+      "en": "Paired",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雙",
+      "en": "Twin",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雙",
+      "en": "Two",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雙",
+      "en": "two",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雙緣",
+      "en": "double-circle-shaped",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "雙耳",
+      "en": "ring handles",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "雙聯",
+      "en": "conjoined",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "雙連瓶",
+      "en": "Coupled vase",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "雜寶紋",
+      "en": "Yixing teapot with assorted treasures decoration in carved lacquer",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雞缸",
+      "en": "Chicken cup in doucai painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雪",
+      "en": "Snowscape",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雪山紅樹",
+      "en": "Snowy Mountains and Red Trees",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雪灘",
+      "en": "Paired Egrets on a Snowy Bank",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雲",
+      "en": "Cloud",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雲",
+      "en": "cloud decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雲紋",
+      "en": "cloud",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雲紋",
+      "en": "cloud decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "雷",
+      "en": "lightning",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "霍州窯",
+      "en": "Houzhou ware",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "霜浦歸漁",
+      "en": "Fishermen Returning on a Frosty Bank",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "霞帔墜",
+      "en": "Jade bridal cape pendant with decoration of youngster playing with goose",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "霽紅",
+      "en": "copper red glaze",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "青山水",
+      "en": "Pot with blue landscape in falangcai polychrome enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "青瓷",
+      "en": "Celadon",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "青白瓷",
+      "en": "bluish-white glaze",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "青金石",
+      "en": "Lapis lazuli",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "青銅",
+      "en": "bronze",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "韓喜之",
+      "en": "Bronze seal with inscription \"Han Xi zhi yin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "韓幹",
+      "en": "han gan",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "韓義",
+      "en": "Bronze seal with inscription \"Han Yi\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "頌",
+      "en": "Hu wine vessel of Song",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "題",
+      "en": "Inscribing a Portrait of Ni Zan",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "類藁",
+      "en": "Classified Draft",
+      "category": "Work or document type",
+      "weight": 1
+    },
+    {
+      "zh": "風",
+      "en": "Whispering Pines in Myriad Valleys",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "風檐展卷",
+      "en": "Reading in an Open Hall",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "風雨歸牧",
+      "en": "Homeward Oxherds in Wind and Rain",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "飛仙菱花",
+      "en": "Foliated mirror decorated with paired dragons and flying deities",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "飾",
+      "en": "Jade Ornament in the Shape of Phoenix Crowned with Dragon",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "飾",
+      "en": "Jade ornament",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "飾",
+      "en": "Jade ornament with deer-and-monkey motif",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "飾件一組",
+      "en": "A Set of Golden Phoenix Ornaments for the Empress’ Court Hat",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "香薰",
+      "en": "incense burner",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "馬和之",
+      "en": "ma hezhi",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "馬球仕女",
+      "en": "Pottery figure of lady playing polo game in sancai glaze",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "駙馬都尉",
+      "en": "Bronze seal with inscription \"Fuma douwei\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "駿馬",
+      "en": "Five Horses",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "高麗",
+      "en": "Korea",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "鬥彩",
+      "en": "doucai painted enamels",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "鬹",
+      "en": "White pottery gui-pitcher",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "魁星點斗",
+      "en": "Artificial planter with a coral carving of the planetary deity Kuixing",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "魚",
+      "en": "Fish",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鰲",
+      "en": "Jade flower-holder in the Shape of Fish-Creature",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鳧式",
+      "en": "Copper incense burner in the shape of a wild duck in cloisonné enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鳩杖首",
+      "en": "Jade Staff Finial in the Shape of a Pigeon",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鳳",
+      "en": "Phoenix",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鳳圖",
+      "en": "phoenix",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鳳紋",
+      "en": "Phoenix",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鴛鴦",
+      "en": "Vietnamese double-headed mandarin duck-shaped kendi in underglaze blue",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鴨",
+      "en": "Jade Duck",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鵲華秋色",
+      "en": "Autumn Colors on the Qiao and Hua Mountains",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鶴紋",
+      "en": "crane decoration",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鷓鴣斑",
+      "en": "Bowl with partridge-style striations on a black ground, Ding ware",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鷹熊",
+      "en": "Jade conjoined vase decorated with eagle and bear in archaic style",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鷺",
+      "en": "Egrets",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鹿",
+      "en": "Deer",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "鹿",
+      "en": "deer",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "黃地",
+      "en": "Copper vase with coiled dragons and peony decoration on a yellow ground in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "黃地",
+      "en": "Vase with rotating interior and openwork of eight trigram and ruyi motifs in yellow ground and fencai polychrome enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "黃河淮河流域",
+      "en": "Map of the Yellow and Huai River Basins",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "黃玉",
+      "en": "yellow jade",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "黃高私",
+      "en": "Bronze seal with inscription \"Huang Gao siyin\"",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "黑地彩",
+      "en": "Copper string-joined stacked box with cloud pattern on a black ground in painted enamels",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "黑漆",
+      "en": "black lacquer",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "黑陶",
+      "en": "Black pottery",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "黑陶",
+      "en": "black pottery",
+      "category": "Material or technique",
+      "weight": 1
+    },
+    {
+      "zh": "鼎",
+      "en": "ding cauldron",
+      "category": "Object form",
+      "weight": 1
+    },
+    {
+      "zh": "鼓",
+      "en": "Bronze drum",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "龍",
+      "en": "dragon pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "龍圖",
+      "en": "dragon",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "龍泉窯",
+      "en": "Longauan ware",
+      "category": "Named reference",
+      "weight": 1
+    },
+    {
+      "zh": "龍紋",
+      "en": "dragon",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "龍紋",
+      "en": "dragons pattern",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "龜",
+      "en": "tortoise",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    },
+    {
+      "zh": "𧭥季獻",
+      "en": "Xu food container of Le Ji Xian",
+      "category": "Motif, symbol or subject",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Use | Museum ECR Transfer Index</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css?v=20261211-header-v7">
+</head>
+<body data-page="ai-use" data-lang="en">
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">NPM</span>
+      <span class="brand-name" data-en="ECR Transfer Index" data-zh="文化詞翻譯索引">ECR Transfer Index</span>
+    </a>
+    <nav class="site-nav">
+      <a href="index.html" data-en="Explorer" data-zh="語料瀏覽">Explorer</a>
+      <a href="report.html" data-en="Project report" data-zh="研究報告">Project report</a>
+      <a href="codebook.html" data-en="Codebook" data-zh="編碼手冊">Codebook</a>
+      <a href="ai-use.html" class="is-active" data-en="AI use" data-zh="AI 使用聲明">AI use</a>
+    </nav>
+    <button class="lang-toggle" type="button">繁中</button>
+  </header>
+
+  <main class="prose-page">
+    <p class="eyebrow" data-en="AI use declaration" data-zh="AI 使用聲明">AI use declaration</p>
+    <h1 data-en="How AI supported the project" data-zh="AI 如何協助這個項目">How AI supported the project</h1>
+    <p class="lede" data-en="AI supported collection, organisation and implementation. The corpus decisions remain subject to source comparison and human review." data-zh="AI 協助蒐集、整理與實作。語料判斷仍須對照原始網頁並由人工覆核。">AI supported collection, organisation and implementation. The corpus decisions remain subject to source comparison and human review.</p>
+
+    <section class="prose-grid">
+      <h2 data-en="Tools and model" data-zh="工具與模型">Tools and model</h2>
+      <div class="body">
+        <p data-en="OpenAI ChatGPT / Codex was used for page inspection, extraction support, duplicate checks, data preparation, code generation and drafting. The interface was built with HTML, CSS and JavaScript." data-zh="使用 OpenAI ChatGPT／Codex 協助檢查頁面、資料擷取、去重、資料整理、程式生成與文字起草。網站以 HTML、CSS 和 JavaScript 製作。">OpenAI ChatGPT / Codex was used for page inspection, extraction support, duplicate checks, data preparation, code generation and drafting. The interface was built with HTML, CSS and JavaScript.</p>
+      </div>
+    </section>
+
+    <section class="prose-grid">
+      <h2 data-en="Division of work" data-zh="工作分工">Division of work</h2>
+      <div class="body">
+        <p data-en="The student chose the research topic, reviewed the coding framework, completed the required human checks and remains responsible for the final interpretation. AI organised the 500 bilingual records, checked duplicate pairs, generated the site code and drafted analysis text." data-zh="學生選擇研究題目、檢視編碼框架、完成規定的人工核查，並負責最終詮釋。AI 負責整理 500 筆雙語資料、檢查重複配對、生成網站程式及起草分析文字。">The student chose the research topic, reviewed the coding framework, completed the required human checks and remains responsible for the final interpretation. AI organised the 500 bilingual records, checked duplicate pairs, generated the site code and drafted analysis text.</p>
+      </div>
+    </section>
+
+    <section class="prose-grid">
+      <h2 data-en="Prompts that worked" data-zh="有效的提示例子">Prompts that worked</h2>
+      <div class="body">
+        <p data-en="“Check every title for exact duplicate Chinese-English pairs and retain only the source URL that matches the stable museum object ID.”" data-zh="「檢查每一筆中英文標題配對是否完全重複，並只保留與穩定館藏編號相符的來源網址。」">“Check every title for exact duplicate Chinese-English pairs and retain only the source URL that matches the stable museum object ID.”</p>
+        <p data-en="“Apply Pedersen's taxonomy at the level of the cultural reference, not the whole title. Distinguish a translated material term from an added explanation.”" data-zh="「以文化詞而非整個標題為單位套用 Pedersen 分類；區分翻譯原文已有的材質詞與額外補充的解釋。」">“Apply Pedersen's taxonomy at the level of the cultural reference, not the whole title. Distinguish a translated material term from an added explanation.”</p>
+      </div>
+    </section>
+
+    <section class="prose-grid">
+      <h2 data-en="AI error found" data-zh="發現的 AI 錯誤">AI error found</h2>
+      <div class="body">
+        <p data-en="An early coding pass treated repeated title pairs as separate entries and sometimes counted ordinary title components as ECR strategies. Manual review exposed the duplicates and the over-labelling. The revised workflow treats the ECR as the unit and separates original strategy labels from proposed review labels." data-zh="早期編碼曾把重複標題當作不同資料，也有時把一般標題成分算作文化詞策略。人工檢視發現了重複與過度標記。修訂流程改以文化詞為單位，並把原始策略欄與建議覆核欄分開。">An early coding pass treated repeated title pairs as separate entries and sometimes counted ordinary title components as ECR strategies. Manual review exposed the duplicates and the over-labelling. The revised workflow treats the ECR as the unit and separates original strategy labels from proposed review labels.</p>
+        <p data-en="AI also sometimes misclassified the ECR strategy even when the Chinese term and English rendering were correctly identified. It could mistake Retention for Direct Translation, overlook Specification when the English added wording such as Book of or painted enamels, confuse Direct Translation with Official Equivalent, or assign different strategies to identical term–rendering pairs. These errors could not be resolved by one static prompt. Human checking repeatedly exposed them, after which the prompt, codebook rules and consistency checks had to be revised and the corpus rerun." data-zh="即使已正確辨認中文詞與英文譯法，AI 有時仍會錯誤判斷 ECR strategy，例如把 Retention 誤判為 Direct Translation、忽略英文新增 Book of 或 painted enamels 等資訊所構成的 Specification、混淆 Direct Translation 與 Official Equivalent，或對相同的中文詞與英文譯法給出不同策略。這些錯誤無法靠一次固定的 prompt 解決；人工檢查反覆找出問題後，必須持續修正 prompt、codebook 規則及一致性檢查，並重新整理語料。">AI also sometimes misclassified the ECR strategy even when the Chinese term and English rendering were correctly identified. It could mistake Retention for Direct Translation, overlook Specification when the English added wording such as Book of or painted enamels, confuse Direct Translation with Official Equivalent, or assign different strategies to identical term–rendering pairs. These errors could not be resolved by one static prompt. Human checking repeatedly exposed them, after which the prompt, codebook rules and consistency checks had to be revised and the corpus rerun.</p>
+      </div>
+    </section>
+  </main>
+  <script src="shared.js?v=20261210-official-equivalent"></script>
+</body>
+</html>

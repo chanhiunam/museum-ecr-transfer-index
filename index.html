@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two Languages. One Object. | Museum ECR Transfer Index</title>
+  <meta name="description" content="An interactive corpus of Chinese-English translation strategies in Taipei Palace Museum object titles.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css?v=20261211-header-v7">
+</head>
+<body data-page="explorer" data-lang="en">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Museum ECR Transfer Index home">
+      <span class="brand-mark">NPM</span>
+      <span class="brand-name" data-en="ECR Transfer Index" data-zh="文化詞翻譯索引">ECR Transfer Index</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html" class="is-active" data-en="Explorer" data-zh="語料瀏覽">Explorer</a>
+      <a href="report.html" data-en="Project report" data-zh="研究報告">Project report</a>
+      <a href="codebook.html" data-en="Codebook" data-zh="編碼手冊">Codebook</a>
+      <a href="ai-use.html" data-en="AI use" data-zh="AI 使用聲明">AI use</a>
+    </nav>
+    <button class="lang-toggle" type="button" aria-label="Switch language">繁中</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-en="Taipei Palace Museum / 500 bilingual object names" data-zh="臺北故宮博物院／500 筆雙語文物名稱">Taipei Palace Museum / 500 bilingual object names</p>
+        <h1 data-en="Two Languages. One Object." data-zh="兩語一物">Two Languages. One Object.</h1>
+        <p class="hero-summary" data-en="A term-level corpus study of 500 Chinese-English museum records, using Jan Pedersen's taxonomy of extralinguistic cultural references (ECRs)." data-zh="本研究以 Jan Pedersen 的文化專有項（ECR）翻譯策略框架，逐詞分析 500 筆故宮中英文物名稱。">A term-level corpus study of 500 Chinese-English museum records, using Jan Pedersen's taxonomy of extralinguistic cultural references (ECRs).</p>
+      </div>
+      <figure class="hero-artifact">
+        <div class="hero-artifact-main">
+          <a href="https://theme.npm.edu.tw/selection/Article.aspx?sNo=04001080&amp;lang=1" target="_blank" rel="noreferrer">
+            <img src="assets/jadeite-cabbage.jpg" alt="Jadeite Cabbage from the National Palace Museum">
+          </a>
+        </div>
+        <a class="hero-artifact-detail" href="https://en.wikipedia.org/wiki/Meat-Shaped_Stone" target="_blank" rel="noreferrer" aria-label="Meat-Shaped Stone, National Palace Museum">
+          <img src="assets/meat-shaped-stone.jpg" alt="Meat-Shaped Stone from the National Palace Museum">
+          <span>肉形石 · MEAT-SHAPED STONE</span>
+        </a>
+        <span class="artifact-number" aria-hidden="true">01</span>
+        <figcaption>
+          <span data-en="Jadeite Cabbage, NPM-0288" data-zh="翠玉白菜，NPM-0288">Jadeite Cabbage, NPM-0288</span>
+          <small data-en="Image: National Palace Museum" data-zh="圖片來源：國立故宮博物院">Image: National Palace Museum</small>
+        </figcaption>
+      </figure>
+      <div class="research-question">
+        <span>RQ</span>
+        <p data-en="In the English translation of East Asian cultural-heritage object names, which conditions in Chinese titles trigger Pedersen's seven ECR strategies: Retention, Specification, Direct Translation, Official Equivalent, Generalization, Substitution or Omission?" data-zh="在東亞文化遺產文物名稱的英譯中，哪些中文詞語條件會促使譯者採用 Pedersen 的七類 ECR 策略：保留、具體化／補充、直譯、慣用對等、概括化、替換或省略？">In the English translation of East Asian cultural-heritage object names, which conditions in Chinese titles trigger Pedersen's seven ECR strategies: Retention, Specification, Direct Translation, Official Equivalent, Generalization, Substitution or Omission?</p>
+      </div>
+    </section>
+
+    <section class="rule-strip" aria-label="Main conditional rules">
+      <article>
+        <span data-en="Transparent material or subject" data-zh="材質或題材含義清楚時">Transparent material or subject</span>
+        <strong data-en="Direct Translation" data-zh="直譯">Direct Translation</strong>
+      </article>
+      <article>
+        <span data-en="Specialist form or culture-specific technique" data-zh="專門器形或文化特有工藝">Specialist form or culture-specific technique</span>
+        <strong data-en="Retention + Specification" data-zh="保留＋補充">Retention + Specification</strong>
+      </article>
+      <article>
+        <span data-en="Allusive or symbolic title" data-zh="標題含典故或象徵意義">Allusive or symbolic title</span>
+        <strong data-en="Generalization" data-zh="概括化">Generalization</strong>
+      </article>
+    </section>
+
+    <section class="stat-strip" aria-label="Corpus overview">
+      <div><strong id="statEntries">500</strong><span data-en="entries" data-zh="筆資料">entries</span></div>
+      <div><strong id="statChecked">50</strong><span data-en="human checked" data-zh="已人工核查">human checked</span></div>
+      <div><strong id="statTerms">1,500</strong><span data-en="ECR terms" data-zh="ECR 詞組">ECR terms</span></div>
+      <div><strong>7</strong><span data-en="ECR strategies" data-zh="ECR 策略">ECR strategies</span></div>
+    </section>
+
+    <section class="explorer" id="explorer">
+      <div class="section-heading">
+        <div>
+          <p class="section-number">01</p>
+          <h2 data-en="Explore the object facets" data-zh="探索文物名稱的構成">Explore the object facets</h2>
+        </div>
+        <p data-en="Search the corpus, isolate an object facet, then follow its ECR strategy across every view." data-zh="搜尋語料、選定物件面向，再在各圖表中查看對應的 ECR 策略。">Search the corpus, isolate an object facet, then follow its ECR strategy across every view.</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-field">
+          <span data-en="Search Chinese, English or entry ID" data-zh="搜尋中文、英文或編號">Search Chinese, English or entry ID</span>
+          <input id="searchInput" type="search" autocomplete="off" placeholder="e.g. 尊, dragon, NPM-0008">
+        </label>
+        <label>
+          <span data-en="Object facets" data-zh="物件面向">Object facets</span>
+          <select id="lexicalSelect">
+            <option value="" data-en="All object facets" data-zh="全部物件面向">All object facets</option>
+          </select>
+        </label>
+        <label>
+          <span data-en="Museum category" data-zh="館藏分類">Museum category</span>
+          <select id="categorySelect">
+            <option value="" data-en="All museum categories" data-zh="全部館藏分類">All museum categories</option>
+          </select>
+        </label>
+        <label>
+          <span data-en="ECR strategy" data-zh="ECR 策略">ECR strategy</span>
+          <select id="strategySelect">
+            <option value="" data-en="All strategies" data-zh="全部策略">All strategies</option>
+          </select>
+        </label>
+        <label class="check-field">
+          <input id="checkedFilter" type="checkbox">
+          <span data-en="Human checked only" data-zh="只顯示人工核查">Human checked only</span>
+        </label>
+        <button id="resetFilters" class="text-button" type="button" data-en="Reset" data-zh="重設">Reset</button>
+      </div>
+
+      <div class="result-summary">
+        <p><strong id="resultCount">500</strong> <span data-en="entries in view" data-zh="筆資料顯示中">entries in view</span></p>
+        <div id="activeFilters" class="active-filters" aria-live="polite"></div>
+      </div>
+
+      <div class="visual-grid">
+        <article class="visual-card visual-wide">
+          <div class="visual-heading">
+            <div>
+              <p class="chart-label" data-en="Relational view" data-zh="關係圖">Relational view</p>
+              <h3 data-en="Object facets → ECR strategy" data-zh="物件面向 → ECR 策略">Object facets → ECR strategy</h3>
+            </div>
+            <p data-en="Click a flow to combine its object facet and ECR strategy in the filters." data-zh="點擊流向可同時篩選該物件面向與 ECR 策略。">Click a flow to combine its object facet and ECR strategy in the filters.</p>
+          </div>
+          <svg id="sankey" class="chart-svg sankey-chart" role="img" aria-label="Sankey diagram from object facets to ECR strategy"></svg>
+          <p class="caption" data-en="Question: Which ECR strategies recur within each object facet? Each segmented ECR term is counted under every strategy mark it carries, so one title may contribute several flows." data-zh="問題：各物件面向中的文化詞通常採用哪些 ECR 策略？每個詞組會按其所帶的策略逐一計數，因此同一個標題可能產生多條流向。">Question: Which ECR strategies recur within each object facet? Each segmented ECR term is counted under every strategy mark it carries, so one title may contribute several flows.</p>
+        </article>
+
+        <article class="visual-card">
+          <div class="visual-heading">
+            <div>
+              <p class="chart-label" data-en="Distributional view" data-zh="分佈圖">Distributional view</p>
+              <h3 data-en="ECR strategy profile by object facet" data-zh="各物件面向的 ECR 策略分佈">ECR strategy profile by object facet</h3>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div id="heatmap" class="heatmap" role="img" aria-label="Heatmap of ECR strategy frequency by object facet"></div>
+          </div>
+          <p class="caption" data-en="Question: After controlling for the number of ECR terms in each object facet, which ECR strategy is proportionally more common? Percentages use the row term count as the denominator." data-zh="問題：比較各物件面向時，哪一種 ECR 策略佔比較高？百分比以該列的 ECR 詞組數為分母。">Question: After controlling for the number of ECR terms in each object facet, which ECR strategy is proportionally more common? Percentages use the row term count as the denominator.</p>
+        </article>
+
+        <article class="visual-card">
+          <div class="visual-heading">
+            <div>
+              <p class="chart-label" data-en="Bilingual view" data-zh="雙語關係圖">Bilingual view</p>
+              <h3 data-en="Chinese term → English rendering" data-zh="中文詞 → 英文譯法">Chinese term → English rendering</h3>
+            </div>
+          </div>
+          <div class="network-controls">
+            <label>
+              <span data-en="Top term pairs" data-zh="顯示詞對數">Top term pairs</span>
+              <input id="networkLimit" type="range" min="8" max="24" step="4" value="16">
+              <output id="networkLimitOut">16</output>
+            </label>
+            <label>
+              <span data-en="Minimum shared entries" data-zh="最少共同筆數">Minimum shared entries</span>
+              <input id="networkMin" type="range" min="1" max="4" step="1" value="1">
+              <output id="networkMinOut">1</output>
+            </label>
+          </div>
+          <svg id="network" class="chart-svg network-chart" role="img" aria-label="Bilingual network of Chinese terms and English renderings"></svg>
+          <p class="caption" data-en="Question: Which Chinese terms have stable English equivalents, and where do renderings vary? Titles are split into individual ECR terms such as 青瓷 / 劃花 / 碗. Click any label to search the corpus." data-zh="問題：哪些中文詞已有穩定的英文對應？哪些詞的譯法較不一致？名稱會拆成個別 ECR 詞組，例如青瓷／劃花／碗。點擊任一個標籤即可搜尋相關語料。">Question: Which Chinese terms have stable English equivalents, and where do renderings vary? Titles are split into individual ECR terms such as 青瓷 / 劃花 / 碗. Click any label to search the corpus.</p>
+        </article>
+      </div>
+
+      <section class="corpus-table-section">
+        <div class="table-toolbar">
+          <div>
+            <p class="section-number">02</p>
+            <h2 data-en="Corpus index" data-zh="語料索引">Corpus index</h2>
+          </div>
+          <div class="table-actions">
+            <button id="exportButton" class="solid-button" type="button" data-en="Export filtered CSV" data-zh="匯出目前篩選結果">Export filtered CSV</button>
+          </div>
+        </div>
+        <div id="strategyLegend" class="strategy-legend" aria-label="Translation strategy colour key"></div>
+        <div class="edit-toolbar">
+          <p id="editStatus" aria-live="polite">No local edits</p>
+          <div>
+            <button id="exportEditedButton" class="text-button" type="button" data-en="Download edited corpus" data-zh="下載已編輯語料" disabled>Download edited corpus</button>
+            <button id="resetEditsButton" class="text-button" type="button" data-en="Reset local edits" data-zh="重設本地修改" disabled>Reset local edits</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="corpusTable">
+            <thead>
+              <tr>
+                <th data-sort="id">ID</th>
+                <th data-sort="en" data-en="English title" data-zh="英文標題">English title</th>
+                <th data-sort="zh" data-en="Chinese title" data-zh="中文標題">Chinese title</th>
+                <th data-en="ECR term / rendering" data-zh="文化詞／英文譯法">ECR term / rendering</th>
+                <th data-sort="category" data-en="Category" data-zh="館藏分類">Category</th>
+                <th data-sort="lexicalTags" data-en="Object facets" data-zh="物件面向">Object facets</th>
+                <th data-sort="strategy" data-en="Title strategy" data-zh="標題策略">Title strategy</th>
+                <th data-en="Checked" data-zh="核查">Checked</th>
+                <th data-en="Source" data-zh="來源">Source</th>
+                <th data-en="Edit" data-zh="編輯">Edit</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="pagination">
+          <button id="prevPage" class="text-button" type="button">← <span data-en="Previous" data-zh="上一頁">Previous</span></button>
+          <span id="pageLabel">1 / 25</span>
+          <button id="nextPage" class="text-button" type="button"><span data-en="Next" data-zh="下一頁">Next</span> →</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-en="Source: National Palace Museum Selections and Open Data. Interface text switches between English and Traditional Chinese; corpus texts remain in their original languages." data-zh="資料來源：國立故宮博物院精選賞析及開放資料。介面可切換英文與繁體中文，語料文本保留原文。">Source: National Palace Museum Selections and Open Data. Interface text switches between English and Traditional Chinese; corpus texts remain in their original languages.</p>
+  </footer>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+
+      <dialog id="editDialog" class="edit-dialog">
+        <form id="editForm">
+          <div class="edit-dialog-header">
+            <div>
+              <p class="chart-label" data-en="Local corpus edit" data-zh="本地語料編輯">Local corpus edit</p>
+              <h2 id="editDialogTitle">Edit entry</h2>
+            </div>
+            <button id="closeEditor" class="dialog-close" type="button" aria-label="Close editor">×</button>
+          </div>
+          <div class="edit-form-grid">
+            <label>
+              <span data-en="Chinese title" data-zh="中文標題">Chinese title</span>
+              <input id="editZh" required>
+            </label>
+            <label>
+              <span data-en="English title" data-zh="英文標題">English title</span>
+              <input id="editEn" required>
+            </label>
+            <label>
+              <span data-en="Dynasty or period" data-zh="朝代或時期">Dynasty or period</span>
+              <input id="editDynasty">
+            </label>
+            <label>
+              <span data-en="Object type" data-zh="器物類型">Object type</span>
+              <input id="editObjectType">
+            </label>
+            <label>
+              <span data-en="Museum category" data-zh="館藏分類">Museum category</span>
+              <select id="editCategory"></select>
+            </label>
+            <label>
+              <span data-en="Primary object facet" data-zh="主要物件面向">Primary object facet</span>
+              <select id="editLexical"></select>
+            </label>
+          </div>
+          <fieldset class="edit-strategies">
+            <legend data-en="Translation strategies" data-zh="翻譯策略">Translation strategies</legend>
+            <div id="editStrategies"></div>
+          </fieldset>
+          <label class="edit-terms-field">
+            <span data-en="ECR terms: 中文 | English | category | strategies, one per line" data-zh="ECR 詞組：中文 | English | category | strategies，每行一組">ECR terms: 中文 | English | category | strategies, one per line</span>
+            <textarea id="editTerms" rows="6" placeholder="富春山居 | Dwelling in the Fuchun Mountains | Motif, symbol or subject | Retention + Direct Translation"></textarea>
+          </label>
+          <label class="edit-checked-field">
+            <input id="editChecked" type="checkbox">
+            <span data-en="I have checked this entry against the museum source" data-zh="我已對照博物館原始頁面核查此筆資料">I have checked this entry against the museum source</span>
+          </label>
+          <p class="edit-note" data-en="Changes are stored in this browser and update the explorer immediately. Download the edited corpus to replace the public data file." data-zh="修改會保存在這個瀏覽器，並即時更新探索介面。下載已編輯語料後，可替換公開網站的資料檔。">Changes are stored in this browser and update the explorer immediately. Download the edited corpus to replace the public data file.</p>
+          <div class="edit-dialog-actions">
+            <button id="cancelEditor" class="text-button" type="button" data-en="Cancel" data-zh="取消">Cancel</button>
+            <button class="solid-button" type="submit" data-en="Save changes" data-zh="儲存修改">Save changes</button>
+          </div>
+        </form>
+      </dialog>
+
+  <script src="shared.js?v=20261210-official-equivalent"></script>
+  <script src="app.js?v=20261210-official-equivalent"></script>
+</body>
+</html>

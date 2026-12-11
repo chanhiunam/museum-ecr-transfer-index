@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Report | Museum ECR Transfer Index</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css?v=20261211-header-v7">
+</head>
+<body data-page="report" data-lang="en">
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">NPM</span>
+      <span class="brand-name" data-en="ECR Transfer Index" data-zh="文化詞翻譯索引">ECR Transfer Index</span>
+    </a>
+    <nav class="site-nav">
+      <a href="index.html" data-en="Explorer" data-zh="語料瀏覽">Explorer</a>
+      <a href="report.html" class="is-active" data-en="Project report" data-zh="研究報告">Project report</a>
+      <a href="codebook.html" data-en="Codebook" data-zh="編碼手冊">Codebook</a>
+      <a href="ai-use.html" data-en="AI use" data-zh="AI 使用聲明">AI use</a>
+    </nav>
+    <button class="lang-toggle" type="button">繁中</button>
+  </header>
+
+  <main class="prose-page">
+    <p class="eyebrow" data-en="Learning report" data-zh="學習報告">Learning report</p>
+    <h1 data-en="Translation rules beneath museum object names" data-zh="館藏名稱底下的翻譯規則">Translation rules beneath museum object names</h1>
+    <p class="lede" data-en="This study tests whether the English rendering of Chinese cultural references follows identifiable rules by object facet, using 500 bilingual museum records from the Taipei Palace Museum." data-zh="本研究以臺北國立故宮博物院 500 筆館藏中英資料，檢驗不同物件面向的文化詞是否遵循可辨識的英文翻譯規則。">This study tests whether the English rendering of Chinese cultural references follows identifiable rules by object facet, using 500 bilingual museum records from the Taipei Palace Museum.</p>
+
+    <section class="prose-grid">
+      <h2 data-en="Origin" data-zh="研究緣起">Origin</h2>
+      <div class="body">
+        <p data-en="Museum object names are compressed translations. A short Chinese title may name an object form, material, technique, motif, person and literary genre at once." data-zh="博物館文物名稱是一種高度壓縮的翻譯。短短的中文標題可以同時指出器物形制、材質、工藝、紋飾、人物與文類。">Museum object names are compressed translations. A short Chinese title may name an object form, material, technique, motif, person and literary genre at once.</p>
+        <p data-en="I selected the Taipei Palace Museum because its bilingual catalogue offers a traceable public record of how the same institution transfers cultural references into English." data-zh="我選擇臺北國立故宮博物院，是因為其雙語館藏目錄提供可追溯的公開資料，能觀察同一機構如何把文化詞轉換成英文。">I selected the Taipei Palace Museum because its bilingual catalogue offers a traceable public record of how the same institution transfers cultural references into English.</p>
+      </div>
+    </section>
+
+    <section class="prose-grid">
+      <h2 data-en="Background" data-zh="研究背景">Background</h2>
+      <div class="body">
+        <p data-en="The analysis uses Jan Pedersen's taxonomy of extralinguistic cultural reference (ECR) transfer strategies: Retention, Specification, Direct Translation, Official Equivalent, Generalization, Substitution and Omission." data-zh="分析採用 Jan Pedersen 的語言外文化指涉（ECR）轉換策略分類：保留、具體化／補充、直譯、慣用對等、概括化、替換及省略。">The analysis uses Jan Pedersen's taxonomy of extralinguistic cultural reference (ECR) transfer strategies: Retention, Specification, Direct Translation, Official Equivalent, Generalization, Substitution and Omission.</p>
+        <p data-en="The corpus treats the ECR as the unit of analysis. A title can therefore carry more than one strategy because its name may contain more than one cultural term." data-zh="語料以文化詞（ECR）而非整個標題作為分析單位，因此一個標題可以同時使用多種策略。">The corpus treats the ECR as the unit of analysis. A title can therefore carry more than one strategy because its name may contain more than one cultural term.</p>
+      </div>
+    </section>
+
+    <section class="prose-grid">
+      <h2 data-en="Gap and questions" data-zh="研究缺口與問題">Gap and questions</h2>
+      <div class="body">
+        <p data-en="Existing museum-translation discussions often evaluate whole titles or institutional tone. They say less about whether different kinds of lexical material trigger different procedures." data-zh="既有博物館翻譯討論多評估整體標題或機構語調，較少說明不同種類的詞彙材料是否會觸發不同翻譯程序。">Existing museum-translation discussions often evaluate whole titles or institutional tone. They say less about whether different kinds of lexical material trigger different procedures.</p>
+        <p data-en="Within the English translation of East Asian cultural-heritage object names, which conditions in Chinese titles trigger Pedersen's seven ECR transfer strategies: Retention, Specification, Direct Translation, Official Equivalent, Generalization, Substitution or Omission? The analysis also asks whether those conditions produce rules that can support consistent bilingual cataloguing." data-zh="在東亞文化遺產文物名稱的英譯中，哪些中文詞彙條件會觸發 Pedersen 的七種 ECR 策略：保留、具體化／補充、直譯、慣用對等、概括化、替換或省略？本研究亦檢驗這些條件能否形成可供雙語館藏編目使用的規則。">Within the English translation of East Asian cultural-heritage object names, which conditions in Chinese titles trigger Pedersen's seven ECR transfer strategies: Retention, Specification, Direct Translation, Official Equivalent, Generalization, Substitution or Omission? The analysis also asks whether those conditions produce rules that can support consistent bilingual cataloguing.</p>
+      </div>
+    </section>
+
+    <section class="prose-grid">
+      <h2 data-en="Method" data-zh="研究方法">Method</h2>
+      <div class="body">
+        <p data-en="The corpus contains 500 bilingual units from 301 museum object IDs. The build used the fixed seed 20261125. It recorded 299 usable title candidates after removing two exact duplicate catalogue labels. The final units combine official catalogue names, object titles and one object description. No AI-generated title or translation entered the corpus. The public site retains object IDs, Chinese and English source URLs, collection dates and checked status." data-zh="語料包含來自 301 個館藏編號的 500 筆雙語單位，建置時使用固定種子 20261125。移除兩筆完全重複的館藏名稱後，記錄了 299 個可用標題候選；最終資料由官方館藏名稱、作品標題及一筆作品介紹組成。語料沒有加入 AI 生成的名稱或譯文。網站保留展品編號、中英文來源網址、擷取日期及核查狀態。">The corpus contains 500 bilingual units from 301 museum object IDs. The build used the fixed seed 20261125. It recorded 299 usable title candidates after removing two exact duplicate catalogue labels. The final units combine official catalogue names, object titles and one object description. No AI-generated title or translation entered the corpus. The public site retains object IDs, Chinese and English source URLs, collection dates and checked status.</p>
+        <p data-en="Fifty records carry human_checked = yes after comparison with the museum pages. The workbook does not preserve a separate count of corrected errors, so this report treats the correction total as a documented limitation rather than claiming that no errors were found." data-zh="有 50 筆資料在對照博物館頁面後標記為 human_checked = yes。工作簿沒有另行保存已修正錯誤的總數，因此本報告把修正數量列為已知限制，不宣稱核查過程沒有發現錯誤。">Fifty records carry human_checked = yes after comparison with the museum pages. The workbook does not preserve a separate count of corrected errors, so this report treats the correction total as a documented limitation rather than claiming that no errors were found.</p>
+        <p data-en="Each title is segmented into individual ECR terms, and each term receives one of six object facets: named reference, religious iconography, work or document type, object form, material or technique, or motif/symbol/subject. The workbook supplies the complete title-level strategy set; the website then assigns its concrete ECR strategies to the segmented terms. The union of term-level labels is checked against the original title-level set. Classification is keyword-assisted and displayed transparently for further review." data-zh="每筆標題會拆成個別文化詞，每個詞歸入六個物件面向之一：具名指涉、宗教圖像、作品或文書類型、器物形制、材質或工藝，以及紋飾／象徵／題材。工作簿提供完整標題策略組，網站再為各拆分詞組判斷具體 ECR 策略，並核對詞級標籤的聯集是否等於原標題策略組。分類由關鍵詞輔助，並公開讓使用者覆核。">Each title is segmented into individual ECR terms, and each term receives one of six object facets: named reference, religious iconography, work or document type, object form, material or technique, or motif/symbol/subject. The workbook supplies the complete title-level strategy set; the website then assigns its concrete ECR strategies to the segmented terms. The union of term-level labels is checked against the original title-level set. Classification is keyword-assisted and displayed transparently for further review.</p>
+      </div>
+    </section>
+
+    <section class="prose-grid">
+      <h2 data-en="Analysis" data-zh="分析">Analysis</h2>
+      <div class="body">
+        <p data-en="Direct Translation appears in 97.6% of entries, making it the default for descriptive meaning. Retention appears in 49.2% and Specification in 27.0%. Generalization (22.2%), Omission (10.4%) and Substitution (5.8%) are more selective." data-zh="直譯出現在 97.6% 的資料，是描述性語意的主要處理方式。保留佔 49.2%，具體化／補充佔 27.0%。概括化（22.2%）、省略（10.4%）及替換（5.8%）較具選擇性。">Direct Translation appears in 97.6% of entries, making it the default for descriptive meaning. Retention appears in 49.2% and Specification in 27.0%. Generalization (22.2%), Omission (10.4%) and Substitution (5.8%) are more selective.</p>
+        <p data-en="The lexical views use term-level data after segmentation. The Sankey diagram and heatmap show that object-form terms frequently combine Direct Translation with Retention and Specification, while motif terms are mostly rendered directly. The bilingual network displays recurring equivalents such as 玉 → jade, 銅 → bronze, 尊 → Zun and 璧 → bi, while titles such as 青瓷劃花碗 are split into 青瓷 / 劃花 / 碗 rather than collapsed into a single category." data-zh="詞彙視角在標題拆分後改用詞級資料。Sankey 圖與熱力圖顯示器物形制詞常結合直譯、保留與具體化，而紋飾詞多直接翻譯；雙語網絡呈現玉→jade、銅→bronze、尊→Zun、璧→bi 等反覆對應，青瓷劃花碗等標題亦會拆成青瓷／劃花／碗，不會被壓縮成單一類別。">The lexical views use term-level data after segmentation. The Sankey diagram and heatmap show that object-form terms frequently combine Direct Translation with Retention and Specification, while motif terms are mostly rendered directly. The bilingual network displays recurring equivalents such as 玉 → jade, 銅 → bronze, 尊 → Zun and 璧 → bi, while titles such as 青瓷劃花碗 are split into 青瓷 / 劃花 / 碗 rather than collapsed into a single category.</p>
+        <p data-en="The strongest rule is a mixed naming formula: retain a specialist Chinese form when it identifies a culturally specific object or material, translate its surrounding description directly, and add an English category word only when readers need a functional anchor." data-zh="最明顯的規則是混合命名法：當文化詞標示特定器物或材質時保留中文形式，直接翻譯周邊描述，並只在讀者需要功能定位時加入英文上位詞。">The strongest rule is a mixed naming formula: retain a specialist Chinese form when it identifies a culturally specific object or material, translate its surrounding description directly, and add an English category word only when readers need a functional anchor.</p>
+        <div class="analysis-rule-callout">
+          <p class="chart-label" data-en="Conditional rule" data-zh="條件規則">Conditional rule</p>
+          <p data-en="Object facet sets the probability of an ECR strategy, but the trigger is the communicative condition: whether an English reader can identify the referent, whether a stable equivalent exists, and whether literal wording preserves the title's cultural function." data-zh="物件面向決定 ECR 策略出現的概率，但真正的觸發條件是溝通情境：英文讀者能否辨認指涉物、是否存在穩定對應詞，以及字面翻譯能否保留標題的文化功能。">Object facet sets the probability of an ECR strategy, but the trigger is the communicative condition: whether an English reader can identify the referent, whether a stable equivalent exists, and whether literal wording preserves the title's cultural function.</p>
+        </div>
+        <div class="analysis-rule-table table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-en="Object facet" data-zh="物件面向">Object facet</th>
+                <th data-en="Condition" data-zh="觸發條件">Condition</th>
+                <th data-en="Typical strategy" data-zh="常見策略">Typical strategy</th>
+                <th data-en="Corpus example" data-zh="語料例子">Corpus example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-en="Object form" data-zh="器物形制">Object form</td>
+                <td data-en="The form is specialist and not transparent from literal English words." data-zh="形制專門，單靠英文字面無法辨識。">The form is specialist and not transparent from literal English words.</td>
+                <td data-en="Retention + Specification; surrounding material is Direct Translation." data-zh="保留＋補充；周邊材質多為直譯。">Retention + Specification; surrounding material is Direct Translation.</td>
+                <td>紅釉尊 → Zun vessel with red glaze</td>
+              </tr>
+              <tr>
+                <td data-en="Object form" data-zh="器物形制">Object form</td>
+                <td data-en="A stable everyday English equivalent already exists." data-zh="英文已有穩定且日常的對應詞。">A stable everyday English equivalent already exists.</td>
+                <td data-en="Direct Translation" data-zh="直譯">Direct Translation</td>
+                <td>碗 → bowl</td>
+              </tr>
+              <tr>
+                <td data-en="Material or technique" data-zh="材質或工藝">Material or technique</td>
+                <td data-en="The material or technique has a transparent technical equivalent." data-zh="材質或工藝有透明、穩定的技術對應詞。">The material or technique has a transparent technical equivalent.</td>
+                <td data-en="Direct Translation" data-zh="直譯">Direct Translation</td>
+                <td>青花 → underglaze blue</td>
+              </tr>
+              <tr>
+                <td data-en="Material or technique" data-zh="材質或工藝">Material or technique</td>
+                <td data-en="The term is culture-specific and an English gloss alone would hide the technique." data-zh="詞語具有文化特殊性，只用英文解釋會掩蓋技法名稱。">The term is culture-specific and an English gloss alone would hide the technique.</td>
+                <td data-en="Retention + Specification" data-zh="保留＋補充">Retention + Specification</td>
+                <td>琺瑯彩 → falangcai painted enamels</td>
+              </tr>
+              <tr>
+                <td data-en="Motif, symbol or subject" data-zh="紋飾、象徵或題材">Motif, symbol or subject</td>
+                <td data-en="The referent is visibly identifiable and literal description preserves it." data-zh="指涉物在畫面中可辨，字面描述能保留原意。">The referent is visibly identifiable and literal description preserves it.</td>
+                <td data-en="Direct Translation" data-zh="直譯">Direct Translation</td>
+                <td>龍 → dragon</td>
+              </tr>
+              <tr>
+                <td data-en="Motif, symbol or subject" data-zh="紋飾、象徵或題材">Motif, symbol or subject</td>
+                <td data-en="The title depends on allusion or symbolism, so literal wording would obscure the visual subject." data-zh="標題依賴典故或象徵，逐字翻譯反而看不清畫面題材。">The title depends on allusion or symbolism, so literal wording would obscure the visual subject.</td>
+                <td data-en="Generalization or explanatory paraphrase" data-zh="概括化或解釋性改寫">Generalization or explanatory paraphrase</td>
+                <td>雙喜圖 → Magpies and Hare</td>
+              </tr>
+              <tr>
+                <td data-en="Named reference" data-zh="具名指涉">Named reference</td>
+                <td data-en="A person, place, dynasty or institution has a recognisable source-language name." data-zh="人物、地點、朝代或機構有可辨識的來源語名稱。">A person, place, dynasty or institution has a recognisable source-language name.</td>
+                <td data-en="Retention through romanisation; generic title elements remain Direct Translation." data-zh="以羅馬化保留；一般標題成分仍採直譯。">Retention through romanisation; generic title elements remain Direct Translation.</td>
+                <td>臺灣地圖 → Map of Taiwan</td>
+              </tr>
+              <tr>
+                <td data-en="Work or document type" data-zh="作品或文書類型">Work or document type</td>
+                <td data-en="The genre has a recognised English equivalent." data-zh="該文類已有公認英文對應詞。">The genre has a recognised English equivalent.</td>
+                <td data-en="Direct Translation" data-zh="直譯">Direct Translation</td>
+                <td>國書 → diplomatic credential</td>
+              </tr>
+              <tr>
+                <td data-en="Religious iconography" data-zh="宗教圖像">Religious iconography</td>
+                <td data-en="The deity or sacred figure has an established romanised name." data-zh="神祇或宗教人物已有慣用羅馬化名稱。">The deity or sacred figure has an established romanised name.</td>
+                <td data-en="Retention, often with Direct Translation of the epithet." data-zh="保留，並常直譯稱號。">Retention, often with Direct Translation of the epithet.</td>
+                <td>大悲觀音 → Kuan-yin of Great Compassion</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p data-en="Omission is reserved for the disappearance of the selected ECR, not for every missing artist, dynasty or mounting word. Substitution requires a different referent, not merely a conventional translation." data-zh="省略只用於所選文化詞消失的情況，不是每個作者、朝代或裝裱詞缺漏都算省略；替換則必須真的指向不同事物，而不是一般慣用翻譯。">Omission is reserved for the disappearance of the selected ECR, not for every missing artist, dynasty or mounting word. Substitution requires a different referent, not merely a conventional translation.</p>
+        <div class="visual-reading-guide">
+          <article>
+            <h3 data-en="Sankey: object facets to ECR strategy" data-zh="Sankey：物件面向到 ECR 策略">Sankey: object facets to ECR strategy</h3>
+            <p data-en="Flow width shows how often an object facet and ECR strategy co-occur. The diagram answers which procedures are associated with object forms, materials, motifs and names before the visitor narrows the corpus." data-zh="流向寬度顯示物件面向與 ECR 策略共同出現的頻率。圖表回答在縮小語料範圍前，器物形制、材質、紋飾與名稱分別常與哪些程序一起出現。">Flow width shows how often an object facet and ECR strategy co-occur. The diagram answers which procedures are associated with object forms, materials, motifs and names before the visitor narrows the corpus.</p>
+          </article>
+          <article>
+            <h3 data-en="Heatmap: strategy profile" data-zh="熱力圖：策略輪廓">Heatmap: strategy profile</h3>
+            <p data-en="Each percentage is divided by the row total, so a large object facet does not look important only because it contains more terms. This reveals conditional differences such as object-form Retention versus motif Generalization." data-zh="每個百分比都以該列總數為分母，因此較大的物件面向不會只因詞數較多而顯得重要。這能顯示器物形制的保留與紋飾題材的概括化等差異。">Each percentage is divided by the row total, so a large object facet does not look important only because it contains more terms. This reveals conditional differences such as object-form Retention versus motif Generalization.</p>
+          </article>
+          <article>
+            <h3 data-en="Network: rendering stability" data-zh="雙語網絡：譯法穩定性">Network: rendering stability</h3>
+            <p data-en="A strong repeated link shows a conventional equivalent, such as 玉 to jade. Several English neighbours for one Chinese term show variation. The controls for top pairs and minimum shared entries test whether the pattern remains when only strongly repeated links are retained." data-zh="較強的重複連線顯示慣用對應，例如玉對應 jade；同一個中文詞連到多個英文譯法則顯示變異。詞對數與最低共同筆數控制可測試只保留高頻連線後，規律是否仍然存在。">A strong repeated link shows a conventional equivalent, such as 玉 to jade. Several English neighbours for one Chinese term show variation. The controls for top pairs and minimum shared entries test whether the pattern remains when only strongly repeated links are retained.</p>
+          </article>
+        </div>
+        <p data-en="Together, the three views triangulate the claim. A visible association in the Sankey can be normalised in the heatmap and inspected at term level in the network. Clicking a flow, heat cell or term then filters the corpus index, where the actual Chinese-English pair and source URL can be checked." data-zh="三張圖共同交叉驗證結論：Sankey 顯示的關聯可在熱力圖中按比例檢驗，再從網絡查看詞彙層面的譯法。點擊流向、方格或詞語後，語料索引會同步篩選，並可核對實際中英配對及來源網址。">Together, the three views triangulate the claim. A visible association in the Sankey can be normalised in the heatmap and inspected at term level in the network. Clicking a flow, heat cell or term then filters the corpus index, where the actual Chinese-English pair and source URL can be checked.</p>
+      </div>
+    </section>
+
+    <section class="prose-grid">
+      <h2 data-en="Conclusion" data-zh="結論">Conclusion</h2>
+      <div class="body">
+        <p data-en="The museum does not apply one strategy uniformly. Its titles follow a hierarchy: transparent description first, selective retention for specialist vocabulary, specification where context is needed, and paraphrase for culturally dense or allusive titles." data-zh="博物館並沒有對所有資料採用單一策略。其標題呈現層級：先保持描述透明，對專業詞彙選擇性保留，在需要語境時補充，對文化密度高或典故性強的標題則改寫。">The museum does not apply one strategy uniformly. Its titles follow a hierarchy: transparent description first, selective retention for specialist vocabulary, specification where context is needed, and paraphrase for culturally dense or allusive titles.</p>
+        <p data-en="The following patterns summarise the most common treatment of each object facet. They are decision tendencies rather than mechanical rules: the selected strategy still depends on the exact source-target rendering." data-zh="下表整理各物件面向最常見的處理方式。這些是判斷傾向而非機械規則；實際策略仍取決於具體的中英詞組對應。">The following patterns summarise the most common treatment of each object facet. They are decision tendencies rather than mechanical rules: the selected strategy still depends on the exact source-target rendering.</p>
+        <div class="analysis-rule-table table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-en="Object facet" data-zh="物件面向">Object facet</th>
+                <th data-en="Typical ECR strategy" data-zh="常見 ECR 策略">Typical ECR strategy</th>
+                <th data-en="Corpus example" data-zh="語料例子">Corpus example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-en="Named reference" data-zh="具名指涉">Named reference</td>
+                <td data-en="Retention when the Romanised name appears; Official Equivalent for an established English designation; Omission when the name is absent." data-zh="英文出現羅馬化名稱時採保留；既有英文專名採慣用對等；名稱完全缺席時採省略。">Retention when the Romanised name appears; Official Equivalent for an established English designation; Omission when the name is absent.</td>
+                <td>清寧宮 → Qingning Palace; 高麗 → Korea; 范寬 → omitted</td>
+              </tr>
+              <tr>
+                <td data-en="Religious iconography" data-zh="宗教圖像">Religious iconography</td>
+                <td data-en="Retention for a Romanised Chinese form; Official Equivalent when an established religious term already exists." data-zh="中文形式以羅馬化保留時採 Retention；目標語已有既定宗教術語時採慣用對等。">Retention for a Romanised Chinese form; Official Equivalent when an established religious term already exists.</td>
+                <td>觀音 → Kuan-yin; 壇城 → mandala</td>
+              </tr>
+              <tr>
+                <td data-en="Work or document type" data-zh="作品或文書類型">Work or document type</td>
+                <td data-en="Direct Translation for a literal genre designation; Official Equivalent for an established administrative or literary concept." data-zh="一般文類採直譯；既定行政或文學概念採慣用對等。">Direct Translation for a literal genre designation; Official Equivalent for an established administrative or literary concept.</td>
+                <td>地圖 → Map; 奏摺 → memorial</td>
+              </tr>
+              <tr>
+                <td data-en="Object form" data-zh="器物形制">Object form</td>
+                <td data-en="Direct Translation for everyday forms; Retention and Specification when a specialist form is kept and explained." data-zh="日常形制採直譯；專門形制保留後再加上功能類別時，採 Retention + Specification。">Direct Translation for everyday forms; Retention and Specification when a specialist form is kept and explained.</td>
+                <td>碗 → bowl; 璧 → bi disc; 尊 → Zun wine vessel</td>
+              </tr>
+              <tr>
+                <td data-en="Material or technique" data-zh="材質與工藝">Material or technique</td>
+                <td data-en="Direct Translation for transparent material or process terms; Official Equivalent for established technical concepts; Retention and Specification for retained technique names with added explanation." data-zh="透明材質或工藝採直譯；既定技術概念採慣用對等；保留工藝名稱並補充說明時採 Retention + Specification。">Direct Translation for transparent material or process terms; Official Equivalent for established technical concepts; Retention and Specification for retained technique names with added explanation.</td>
+                <td>紅釉 → red glaze; 青花 → underglaze blue; 五彩 → wucai painted enamels</td>
+              </tr>
+              <tr>
+                <td data-en="Motif, symbol or subject" data-zh="紋飾、象徵或題材">Motif, symbol or subject</td>
+                <td data-en="Direct Translation for transparent visual subjects; Generalization for allusive or symbolic titles; Omission when a non-essential motif disappears." data-zh="可辨識的視覺題材採直譯；典故或象徵性標題採概括化；非關鍵紋飾消失時採省略。">Direct Translation for transparent visual subjects; Generalization for allusive or symbolic titles; Omission when a non-essential motif disappears.</td>
+                <td>龍 → dragon; 雙喜圖 → Magpies and Hare</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p data-en="These patterns matter because they reveal how an institution balances access with cultural specificity. The rules can support more consistent bilingual catalogue writing and clearer editorial review." data-zh="這些規律顯示機構如何在可理解性與文化特殊性之間取得平衡，也可用於改善雙語目錄的一致性及編輯覆核。">These patterns matter because they reveal how an institution balances access with cultural specificity. The rules can support more consistent bilingual catalogue writing and clearer editorial review.</p>
+      </div>
+    </section>
+
+    <section class="prose-grid">
+      <h2 data-en="Figures" data-zh="圖表">Figures</h2>
+      <div class="body report-figure-grid">
+        <figure class="report-figure" aria-labelledby="strategy-chart-title">
+          <h3 id="strategy-chart-title" data-en="Strategy prevalence across 500 entries" data-zh="500 筆資料中的策略分佈">Strategy prevalence across 500 entries</h3>
+          <div class="report-bars">
+            <div class="report-bar-row"><span data-en="Direct Translation" data-zh="直譯">Direct Translation</span><div class="report-bar-track"><div class="report-bar-fill" style="width:97.6%"></div></div><span class="report-bar-value">97.6%</span></div>
+            <div class="report-bar-row"><span data-en="Retention" data-zh="保留">Retention</span><div class="report-bar-track"><div class="report-bar-fill" style="width:49.2%"></div></div><span class="report-bar-value">49.2%</span></div>
+            <div class="report-bar-row"><span data-en="Specification" data-zh="具體化／補充">Specification</span><div class="report-bar-track"><div class="report-bar-fill" style="width:27%"></div></div><span class="report-bar-value">27.0%</span></div>
+            <div class="report-bar-row"><span data-en="Generalization" data-zh="概括化">Generalization</span><div class="report-bar-track"><div class="report-bar-fill" style="width:22.2%"></div></div><span class="report-bar-value">22.2%</span></div>
+            <div class="report-bar-row"><span data-en="Omission" data-zh="省略">Omission</span><div class="report-bar-track"><div class="report-bar-fill" style="width:10.4%"></div></div><span class="report-bar-value">10.4%</span></div>
+            <div class="report-bar-row"><span data-en="Substitution" data-zh="替換">Substitution</span><div class="report-bar-track"><div class="report-bar-fill" style="width:5.8%"></div></div><span class="report-bar-value">5.8%</span></div>
+          </div>
+          <figcaption data-en="Figure 1. The percentage of entries carrying each title-level strategy flag in the source workbook. Official Equivalent is assessed at term level and is not part of the original six title-level fields." data-zh="圖一：原始工作簿中各標題策略欄位的資料百分比。慣用對等在詞級判定，不屬原始六個標題策略欄位。">Figure 1. The percentage of entries carrying each title-level strategy flag in the source workbook. Official Equivalent is assessed at term level and is not part of the original six title-level fields.</figcaption>
+        </figure>
+
+        <figure class="report-figure" aria-labelledby="lexical-rule-title">
+          <h3 id="lexical-rule-title" data-en="Object facet changes the procedure" data-zh="物件面向改變翻譯程序">Object facet changes the procedure</h3>
+          <div class="report-rule-grid">
+            <div class="report-rule"><strong>25%</strong><span data-en="Object-form terms carry Retention." data-zh="器物形制詞帶有保留策略。">Object-form terms carry Retention.</span></div>
+            <div class="report-rule"><strong>94%</strong><span data-en="Motif and subject terms use Direct Translation." data-zh="紋飾與題材詞採用直譯。">Motif and subject terms use Direct Translation.</span></div>
+            <div class="report-rule"><strong>58%</strong><span data-en="Named-reference terms carry Retention." data-zh="具名指涉詞帶有保留策略。">Named-reference terms carry Retention.</span></div>
+          </div>
+          <figcaption data-en="Figure 2. Term-level multi-label associations within three object facets: 80 of 319 object-form terms, 652 of 692 motif and subject terms, and 42 of 72 named-reference terms carry the highlighted ECR strategy." data-zh="圖二：三種物件面向的詞級多重標記關聯：器物形制 319 個詞中有 80 個、紋飾與題材 692 個詞中有 652 個、具名指涉 72 個詞中有 42 個帶有所示 ECR 策略。">Figure 2. Term-level multi-label associations within three object facets: 80 of 319 object-form terms, 652 of 692 motif and subject terms, and 42 of 72 named-reference terms carry the highlighted ECR strategy.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="prose-grid">
+      <h2 data-en="Reflection" data-zh="反思">Reflection</h2>
+      <div class="body">
+        <p data-en="The hardest part was not identifying ECR terms, but deciding which ECR strategy applied to each term. The codebook reduces some uncertainty, but it cannot eliminate ambiguity: a rendering may be literal, an established equivalent or a context-dependent compromise at the same time. The first AI-assisted coding pass was not consistently correct. It sometimes selected the wrong term, reused a rendering that did not occur in the English title, or assigned different strategies to identical Chinese-term and English-rendering pairs. Human checking repeatedly exposed these errors, and each correction required further dialogue with the AI, comparison against the corpus and revision of the coding rules." data-zh="最困難的不是辨認文化詞，而是判斷每個詞應採用哪一種 ECR 策略。Codebook 能減少部分不確定性，但無法消除歧義：同一個譯法可能同時涉及字面翻譯、既定對等與依賴語境的折衷。第一輪 AI 輔助編碼並非持續正確；它曾選錯詞組、使用英文標題中根本不存在的譯法，或對相同的中文詞與英文譯法給出不同策略。人工檢查反覆揭示這些錯誤，而每一次修正都需要繼續與 AI 對話、重新核對語料並修改判定規則。">The hardest part was not identifying ECR terms, but deciding which ECR strategy applied to each term. The codebook reduces some uncertainty, but it cannot eliminate ambiguity: a rendering may be literal, an established equivalent or a context-dependent compromise at the same time. The first AI-assisted coding pass was not consistently correct. It sometimes selected the wrong term, reused a rendering that did not occur in the English title, or assigned different strategies to identical Chinese-term and English-rendering pairs. Human checking repeatedly exposed these errors, and each correction required further dialogue with the AI, comparison against the corpus and revision of the coding rules.</p>
+        <p data-en="This iterative process also changed the unit of analysis. Title-level coding was too coarse: 孟子註疏解經, for example, requires different decisions for 孟子, 註疏解 and 經. The final workflow therefore combines human judgement, corpus comparison, repeated AI discussion and automated consistency checks. Limitations remain: only 50 records are marked as manually rechecked, keyword-assisted segmentation can still miss terms, and Official Equivalent versus Direct Translation remains a boundary requiring expert validation. Future work should include full human coding and inter-coder reliability testing, followed by comparison across additional museums." data-zh="這個反覆修正的過程也改變了分析單位。標題層級編碼過於粗略，例如孟子註疏解經便需要分別判斷孟子、註疏解與經。最終流程因此結合人工判斷、語料核對、反覆與 AI 討論及自動一致性檢查。限制仍然存在：目前只有 50 筆標記為人工核查，關鍵詞輔助切分仍可能遺漏詞組，而 Official Equivalent 與 Direct Translation 的界線仍需專家驗證。未來應進行完整人工編碼與編碼者間信度測試，並比較更多博物館資料。">This iterative process also changed the unit of analysis. Title-level coding was too coarse: 孟子註疏解經, for example, requires different decisions for 孟子, 註疏解 and 經. The final workflow therefore combines human judgement, corpus comparison, repeated AI discussion and automated consistency checks. Limitations remain: only 50 records are marked as manually rechecked, keyword-assisted segmentation can still miss terms, and Official Equivalent versus Direct Translation remains a boundary requiring expert validation. Future work should include full human coding and inter-coder reliability testing, followed by comparison across additional museums.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-en="Source corpus: National Palace Museum bilingual collection pages. Methods and source links are recorded in the dataset." data-zh="語料來源：國立故宮博物院雙語館藏頁。方法與來源連結均記錄於資料集。">Source corpus: National Palace Museum bilingual collection pages. Methods and source links are recorded in the dataset.</p>
+  </footer>
+  <script src="shared.js?v=20261210-official-equivalent"></script>
+</body>
+</html>
