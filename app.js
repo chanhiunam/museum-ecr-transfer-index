@@ -252,12 +252,11 @@ function lexicalTagTokens(record) {
 function renderSankey(records) {
   const svg = $("#sankey");
   const width = Math.max(svg.clientWidth, 720);
-  const height = 420;
-  svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+  svg.setAttribute("viewBox", `0 0 ${width} 420`);
   svg.replaceChildren();
 
   if (!records.length) {
-    addSvgText(svg, width / 2, height / 2, t("empty"), 15, "middle");
+    addSvgText(svg, width / 2, 210, t("empty"), 15, "middle");
     return;
   }
 
@@ -280,25 +279,14 @@ function renderSankey(records) {
     rightTotals[strategy] = (rightTotals[strategy] || 0) + value;
   });
   const right = Object.entries(rightTotals).filter(([, value]) => value > 0).sort((a, b) => b[1] - a[1]);
+  const height = Math.max(540, 360 + Math.max(left.length, right.length) * 30);
+  svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
   const total = left.reduce((sum, [, value]) => sum + value, 0);
-  const top = 54;
-  const bottom = height - 45;
-  const gap = 13;
-  const usable = bottom - top - gap * Math.max(0, left.length - 1);
-  const leftNodes = [];
-  const rightNodes = [];
-  let y = top;
-  left.forEach(([name, value]) => {
-    const h = Math.max(28, value / total * usable);
-    leftNodes.push({ name, value, y, h });
-    y += h + gap;
-  });
-  y = top;
-  right.forEach(([name, value]) => {
-    const h = Math.max(28, value / total * usable);
-    rightNodes.push({ name, value, y, h });
-    y += h + gap;
-  });
+  const top = 62;
+  const bottom = height - 46;
+  const gap = 14;
+  const leftNodes = layoutSankeyColumn(left, top, bottom, gap);
+  const rightNodes = layoutSankeyColumn(right, top, bottom, gap);
 
   const leftX = Math.min(180, width * 0.2);
   const rightX = width - Math.min(180, width * 0.2);
@@ -314,9 +302,12 @@ function renderSankey(records) {
     const value = flows[key];
     const sourceOffset = leftOffsets[lexical] || 0;
     const targetOffset = rightOffsets[strategy] || 0;
-    const sy = source.y + sourceOffset + ((source.h - Math.min(source.h, total ? (source.value / total) * usable : 1)) * 0);
+    const sy = source.y + sourceOffset;
     const ty = target.y + targetOffset;
-    const linkHeight = Math.max(3, (value / total) * usable);
+    const linkHeight = Math.max(0.8, Math.min(
+      source.h * (value / source.value),
+      target.h * (value / target.value),
+    ));
     leftOffsets[lexical] = sourceOffset + linkHeight;
     rightOffsets[strategy] = targetOffset + linkHeight;
     const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
@@ -325,7 +316,7 @@ function renderSankey(records) {
     path.setAttribute("d", `M${x1},${sy} C${(x1 + x2) / 2},${sy} ${(x1 + x2) / 2},${ty} ${x2},${ty}`);
     path.setAttribute("fill", "none");
     path.setAttribute("stroke", STRATEGY_COLOURS[strategy]);
-    path.setAttribute("stroke-opacity", "0.34");
+    path.setAttribute("stroke-opacity", "0.2");
     path.setAttribute("stroke-width", linkHeight);
     path.setAttribute("class", "sankey-link");
     path.setAttribute("tabindex", "0");
@@ -349,7 +340,7 @@ function renderSankey(records) {
     rect.setAttribute("class", "sankey-node");
     rect.addEventListener("click", () => setFilters({ lexical: node.name }));
     svg.append(rect);
-    addSvgText(svg, leftX - 8, node.y + node.h / 2 + 4, lexicalLabel(node.name), 12, "end");
+    addSankeyLabel(svg, leftX - 9, node.y + node.h / 2 + 4, lexicalLabel(node.name), "end");
   });
 
   rightNodes.forEach((node) => {
@@ -362,11 +353,46 @@ function renderSankey(records) {
     rect.setAttribute("class", "sankey-node");
     rect.addEventListener("click", () => setFilters({ strategy: node.name }));
     svg.append(rect);
-    addSvgText(svg, rightX + nodeWidth + 8, node.y + node.h / 2 + 4, strategyLabel(node.name), 12, "start");
+    addSankeyLabel(svg, rightX + nodeWidth + 9, node.y + node.h / 2 + 4, strategyLabel(node.name), "start");
   });
 
   addSvgText(svg, leftX - 8, 25, t("source"), 11, "end");
   addSvgText(svg, rightX + nodeWidth + 8, 25, t("target"), 11, "start");
+}
+
+function layoutSankeyColumn(entries, top, bottom, gap, minHeight = 18) {
+  if (!entries.length) return [];
+  const available = Math.max(0, bottom - top - gap * (entries.length - 1));
+  const valueTotal = entries.reduce((sum, [, value]) => sum + value, 0);
+  const baseHeight = Math.min(minHeight, available / entries.length);
+  const flexibleSpace = Math.max(0, available - baseHeight * entries.length);
+  let y = top;
+  return entries.map(([name, value]) => {
+    const h = baseHeight + (valueTotal ? value / valueTotal * flexibleSpace : 0);
+    const node = { name, value, y, h };
+    y += h + gap;
+    return node;
+  });
+}
+
+function addSankeyLabel(svg, x, y, value, anchor) {
+  const group = document.createElementNS("http://www.w3.org/2000/svg", "g");
+  const background = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+  const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+  background.setAttribute("class", "sankey-label-bg");
+  text.setAttribute("class", "sankey-label");
+  text.setAttribute("x", x);
+  text.setAttribute("y", y);
+  text.setAttribute("font-size", 12);
+  text.setAttribute("text-anchor", anchor);
+  text.textContent = value;
+  group.append(background, text);
+  svg.append(group);
+  const box = text.getBBox();
+  background.setAttribute("x", box.x - 4);
+  background.setAttribute("y", box.y - 2);
+  background.setAttribute("width", box.width + 8);
+  background.setAttribute("height", box.height + 4);
 }
 
 function addSvgText(svg, x, y, value, size = 12, anchor = "start", extra = {}) {

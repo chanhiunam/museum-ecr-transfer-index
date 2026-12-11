@@ -486,12 +486,21 @@ select {
 .sankey-node,
 .sankey-link,
 .network-node { cursor: pointer; }
-.sankey-link:hover { opacity: .72; }
+.sankey-link:hover { stroke-opacity: .58; }
 .sankey-label,
 .network-label {
   fill: var(--ink);
   font-family: var(--font-sans);
   font-size: 12px;
+  paint-order: stroke fill;
+  stroke: var(--paper);
+  stroke-linejoin: round;
+  stroke-width: 4px;
+}
+
+.sankey-label-bg {
+  fill: var(--white);
+  opacity: .96;
 }
 
 .heatmap-scroll {
@@ -1031,14 +1040,13 @@ body {
 }
 
 .brand-mark {
-  width: 40px;
-  height: 40px;
-  border: 1px solid var(--ink);
+  width: 44px;
+  height: 44px;
+  flex: 0 0 auto;
+  border: 0;
   background: transparent;
   color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 10px;
-  letter-spacing: .12em;
+  object-fit: contain;
 }
 
 .brand-name {
@@ -1416,7 +1424,15 @@ select:focus {
 }
 
 .chart-label { color: var(--green); }
-.caption { border-top-color: var(--rule); font-family: var(--font-display); }
+.caption {
+  border-top-color: var(--rule);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: .01em;
+  line-height: 1.75;
+}
 
 .corpus-table-section { margin-top: clamp(105px, 10vw, 160px); }
 .table-toolbar { border-bottom: 1px solid var(--ink); }
@@ -1564,6 +1580,7 @@ tbody tr:hover { background: rgb(219 224 210 / 42%); }
   .section-heading h2,
   .table-toolbar h2 { font-size: clamp(36px, 12vw, 54px); }
   .visual-card { padding: 20px 16px; }
+  .sankey-chart { min-width: 680px; }
   .section-heading,
   .table-toolbar {
     grid-template-columns: minmax(0, 1fr);
