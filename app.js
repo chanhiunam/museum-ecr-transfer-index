@@ -553,7 +553,7 @@ function renderTable(records) {
     const row = document.createElement("tr");
     row.innerHTML = `
       <td>${escapeHtml(record.id)}</td>
-      <td><button type="button" class="text-button title-search-button">${escapeHtml(record.en)}</button></td>
+      <td class="english-title-column"><button type="button" class="text-button title-search-button">${escapeHtml(record.en)}</button></td>
       <td>${escapeHtml(record.zh)}</td>
       <td>${termMap(record)}</td>
       <td>${escapeHtml(categoryLabel(record.category))}</td>
